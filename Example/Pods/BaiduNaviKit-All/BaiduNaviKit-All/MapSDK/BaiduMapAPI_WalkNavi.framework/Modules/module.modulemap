@@ -1,0 +1,6 @@
+framework module BaiduMapAPI_WalkNavi {
+  umbrella header "BMKWalkNaviComponent.h"
+
+  export *
+  module * { export * }
+}

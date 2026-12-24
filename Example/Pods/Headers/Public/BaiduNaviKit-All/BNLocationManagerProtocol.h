@@ -1,0 +1,1 @@
+../../../BaiduNaviKit-All/BaiduNaviKit-All/NaviSDK/inc/BNLocationManagerProtocol.h

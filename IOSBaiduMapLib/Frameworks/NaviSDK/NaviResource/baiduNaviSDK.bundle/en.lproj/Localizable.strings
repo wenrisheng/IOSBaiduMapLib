@@ -1,0 +1,178 @@
+/*
+  Localizable.strings
+  BNLanguageManager
+
+  Created by zhaoxiangru on 2024/11/5.
+  Copyright © 2024 Chen,Xintao. All rights reserved.
+*/
+// 示例
+// 引入头文件#import "BNLanguageManager.h"
+// BNLanguageManager_Localized(@"你好")
+// "你好" = "Hello";
+
+// 公用
+"米" = "m";
+"公里" = "km";
+"分" = "min";
+"小时" = "h";
+"取消" = "Cancel";
+"确定" = "OK";
+"确认" = "YES";
+"退出导航" = "Exit Navigation";
+"退出" = "Exit";
+"继续导航" = "Continue";
+"平均车速" = "AVG";
+"限速" = "Limit";
+"剩余/米" = "Rem/m";
+"剩余/m" = "Rem/m";
+"剩余/km" = "Rem/km";
+
+// BNGuideViewModelFactory
+"未知路" = "Nameless Road";
+"往" = "to";
+"方向" = "direction";
+"去往" = "to";
+"到达" = "Arrive at ";
+"目的地" = "destination";
+"随后" = "Then";
+"进入" = "onto";
+"即将进入" = "Will onto ";
+"出口" = "Exit ";
+"现在" = "Now ";
+"请行驶到" = "Please drive to ";
+
+// BNExpandView
+" 米后" = " m later";
+"进入 " = "onto ";
+"往 " = "to ";
+",随后" = ", Then";
+
+// BNaviHighwayDynaItemUtils
+"服务区" = "Service Area";
+"收费站" = "Toll_gate";
+"停车区" = "Parking Area";
+"加油站" = "Petrol Station";
+"加气站" = "Gas filling station";
+"观景台" = "Guanjingtai";
+"加水站" = "Water Station";
+"紧急停车带" = "Emergency Parking Lot";
+
+// BNViewAllButtonViewViewModel
+"全览" = "View All";
+"退出全览" = "Resume";
+
+// BNINTBarChartView
+"全程" = "Whole";
+"剩余" = "Remain";
+
+// BNSTNewETABarModel
+"--分钟" = "--min";
+"<1分钟" = "< 1min";
+
+// BNSTNewETABarModel
+"已行驶" = "Traveled";
+"到达" = " Arrival";
+
+// BNaviModel
+"您已偏离路线" = "Deviated from the route";
+"正在算路，请稍候" = "Route recalculation...";
+// 修改诱导面板文案
+"正在更新路线..." = "Updating route...";
+"正在加载数据" = "Loading data...";
+"等待重算路中" = "Recalculating route...";
+"偏离路线" = "Route deviation";
+
+// BNSTNewETABar
+"是否退出导航?" = "Are you sure to exit navigation?";
+
+// BNSTNewETABarContentView
+"距最近途经点" = "Away from stop";
+"距途经点" = "Away from nearest stop";
+
+// BNaviSateliteView
+"定位信号弱" = "Weak positioning signal";
+"中" = "Medium";
+"强" = "Strong";
+"北斗定位" = "Beidou";
+"北斗高精" = "Beidou HD";
+"隧道定位中" = "Tunnel positioning";
+"地库定位中" = "Basement Parking positioning";
+
+/// 桥上桥下/主辅路文案
+"切换主路" = "Main Road";
+"切换辅路" = "Auxiliary";
+"切换桥上" = "Over";
+"切换桥下" = "Under";
+
+/// 隧道场景
+"即将出隧道" = "Coming out of the tunnel";
+"距隧道出口" = "From tunnel exit ";
+
+/// 弹窗、toast
+"未通过授权，暂不能使用百度导航SDK" = "Without authorization, you cannot use Baidu Navigation SDK";
+"已到达目的地，%d秒后当前导航结束" = "Destination reached, current navigation ends after %d seconds";
+"已开启导航不能重复开启。" = "If the navigation is enabled, it cannot be enabled again.";
+"导航类型不匹配。" = "The navigation type does not match.";
+"确认删除途经点？" = "Are you sure about deleting the transit point?";
+"途经点最多可添加%d个" = "A maximum of %d points can be added";
+"暂时无法获取您的位置，请稍候再试" = "Unable to retrieve your location, please try again later";
+"路线规划失败" = "Routing failure";
+"路径规划失败" = "Routing failure";
+"网络连接超时，请重试～" = "Network connection timed out, please try again ~";
+"导航服务尚未初始化完成,请稍候" = "The navigation service has not been initialized. Please wait...";
+"无法获取当前位置" = "Unable to get current location";
+"请到设置中开启卫星定位" = "Please go to Settings to enable GPS";
+"开启定位服务" = "Enabling location Services";
+"定位服务未开启,请到系统设置中打开定位服务。" = "The location service is not enabled. Enable the location service in system Settings.";
+"我知道了" = "OK";
+"起终点太近" = "Starting and ending too close";
+"开启省电模式，导航底图将出现卡顿" = "If the power saving mode is enabled, a logjam appears in the navigation";
+//"模式切换失败，请稍后重试" = "Mode switchover failed. Please try again later";
+"无法发起导航" = "Unable to initiate navigation";
+"无法连接网络" = "Unable to connect to network";
+"找不到该地点" = "The location could not be found";
+"切换导航模式..." = "Switch navigation mode...";
+"路线规划中..." = "Planning the route...";
+"卫星信号弱" = "Weak positioning signal";
+"卫星定位中\r\n请行驶到开阔地带" = "Satellite positioning\r\nPlease drive to open ground";
+"请设置允许百度地图使用卫星定位" = "Please set to allow Baidu map to use GPS";
+"正在重新规划路线…" = "Rerouting is underway...";
+//"您已偏离路线，正在重新规划路线……" = "You have deviated from your route and are rerouting...";
+//"偏航路线规划成功！" = "Yaw planning successful!";
+"删除途经点，计算路线中" = "Delete the stop. Calculate the route";
+"正在为您切换路线" = "Switching route for you";
+// 免责声明
+"拒绝" = "Reject";
+"接受" = "Accept";
+
+"周日" = "Sun.";
+"周一" = "Mon.";
+"周二" = "Tues.";
+"周三" = "Wed.";
+"周四" = "Thur.";
+"周五" = "Fri.";
+"周六" = "Sat.";
+
+"当前行驶在\r\n无数据道路上" = "No data for road";
+
+"路线规划失败，自动为您重新算路" = "Route planning failure, automatic rerouting for you";
+"请检查网络或重新算路" = "Check the network or recalculate";
+"立即重算" = "Immediate rerouting";
+
+"途经点已到达，是否结束导航?" = "The pass point has been reached. Do you want to end the navigation?";
+"结束导航" = "Exit Navigation";
+
+"打开定位开关" = "Turn on GPS";
+"定位服务未开启，请进入系统【设置】>【隐私】>【定位服务】中开启使用定位服务" = "Location services are off. Go to [Settings] > [Privacy] > [Location Services] to turn it on.";
+"知道了" = "OK";
+"百度地图搭配“精确位置”使用时体验最佳；" = "Baidu Maps works best with [Precise Location] enabled.";
+"授权允许百度地图使用您的“精确位置”后，百度地图各项功能服务将更加便捷准确。" = "Allowing Baidu Maps to use your [Precise Location] makes its features faster and more accurate.";
+"在“设置”中打开" = "Turn on in [Settings]";
+"继续关闭精准定位" = "Continue to turn off precise location";
+
+"定位信号弱" = "Weak positioning signal";
+"定位信号中" = "Medium positioning signal";
+"定位信号强" = "Strong positioning signal";
+"行驶到" = "Drive to ";
+"当前路线" = "Current route";
+"探测路线" = "Detection route";

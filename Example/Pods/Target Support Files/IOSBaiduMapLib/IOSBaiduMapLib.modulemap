@@ -1,0 +1,6 @@
+framework module IOSBaiduMapLib {
+  umbrella header "IOSBaiduMapLib-umbrella.h"
+
+  export *
+  module * { export * }
+}

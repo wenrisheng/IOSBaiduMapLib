@@ -1,0 +1,39 @@
+{
+  "name": "IOSBaiduMapLib",
+  "version": "0.1.0",
+  "summary": "A short description of IOSBaiduMapLib.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/wrs/IOSBaiduMapLib",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "wrs": "252797991@qq.com"
+  },
+  "source": {
+    "git": "https://github.com/wrs/IOSBaiduMapLib.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source_files": "IOSBaiduMapLib/Classes/**/*",
+  "frameworks": [
+    "Accelerate",
+    "AdSupport",
+    "AssetsLibrary",
+    "UserNotifications",
+    "MediaPlayer",
+    "CoreLocation",
+    "CoreBluetooth",
+    "CoreTelephony",
+    "CoreMotion"
+  ],
+  "libraries": [
+    "sqlite3.0",
+    "c++",
+    "iconv",
+    "z"
+  ]
+}
