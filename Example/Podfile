@@ -1,14 +1,13 @@
+#source 'https://gitee.com/mirrors/CocoaPods-Specs.git'
+
 use_frameworks!
 
 platform :ios, '10.0'
 
 target 'IOSBaiduMapLib_Example' do
   pod 'IOSBaiduMapLib', :path => '../'
-  pod 'BaiduNaviKit-All', '8.0.0' # 默认集成Base Map Navi WalkNavi组件
+ 
+# pod 'BaiduNaviKit-All', '8.0.0'
   
-  target 'IOSBaiduMapLib_Tests' do
-    inherit! :search_paths
 
-    
-  end
 end

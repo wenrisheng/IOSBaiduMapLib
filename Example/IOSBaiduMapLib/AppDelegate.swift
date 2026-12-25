@@ -7,15 +7,32 @@
 //
 
 import UIKit
+import BaiduMapAPI_Base
+import BaiduMapAPI_Map
+import BMKLocationKit
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
     var window: UIWindow?
-
-
+    var mapManager: BMKMapManager?
+    
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
+        
+        BMKLocationAuth.sharedInstance()?.checkPermision(withKey: "Please enter your key", authDelegate: self)
+        BMKLocationAuth.sharedInstance()?.setAgreePrivacy(true)
+        BMKMapManager.setAgreePrivacy(true)
+        mapManager = BMKMapManager()
+        if BMKMapManager.setCoordinateTypeUsedInBaiduMapSDK(BMK_COORD_TYPE.COORDTYPE_BD09LL) {
+            NSLog("经纬度类型设置成功")
+        } else {
+            NSLog("经纬度类型设置失败")
+        }
+        if !(mapManager!.start("Please enter your key", generalDelegate: self)) {
+            NSLog("启动引擎失败")
+        }
+        
         return true
     }
 
@@ -40,7 +57,31 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     func applicationWillTerminate(_ application: UIApplication) {
         // Called when the application is about to terminate. Save data if appropriate. See also applicationDidEnterBackground:.
     }
+}
 
+extension AppDelegate: BMKLocationAuthDelegate {
+    func onCheckPermissionState(_ iError: BMKLocationAuthErrorCode) {
+        if iError != .success {
+            NSLog("百度定位鉴权失败: %ld", iError.rawValue)
+        } else {
+            NSLog("百度定位鉴权成功")
+        }
+    }
+}
 
+extension AppDelegate: BMKGeneralDelegate {
+    func onGetNetworkState(_ iError: Int32) {
+        if iError != 0 {
+            NSLog("百度地图网络错误: %d", iError)
+        }
+    }
+
+    func onGetPermissionState(_ iError: Int32) {
+        if iError != 0 {
+            NSLog("百度地图鉴权失败: %d", iError)
+        } else {
+            NSLog("百度地图鉴权成功")
+        }
+    }
 }
 

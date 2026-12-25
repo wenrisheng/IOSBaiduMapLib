@@ -1,0 +1,1 @@
+../../../../../IOSBaiduMapLib/Frameworks/NaviSDK/inc/BNLocationManagerProtocol.h

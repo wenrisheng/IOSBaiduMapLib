@@ -1,0 +1,1 @@
+../../../../../IOSBaiduMapLib/Frameworks/NaviSDK/inc/BNBackgroundNavigationViewManagerProtocol.h

@@ -1,42 +1,29 @@
 PODS:
-  - BaiduNaviKit-All (8.0.0):
-    - BaiduNaviKit-All/Base (= 8.0.0)
-    - BaiduNaviKit-All/Map (= 8.0.0)
-    - BaiduNaviKit-All/Navi (= 8.0.0)
-    - BaiduNaviKit-All/WalkNavi (= 8.0.0)
-  - BaiduNaviKit-All/Base (8.0.0)
-  - BaiduNaviKit-All/Map (8.0.0):
-    - BaiduNaviKit-All/Base
-  - BaiduNaviKit-All/Navi (8.0.0):
-    - BaiduNaviKit-All/Map
-  - BaiduNaviKit-All/WalkNavi (8.0.0):
-    - BaiduNaviKit-All/Map
-    - Masonry (~> 1.1.0)
-    - OpenCV (~> 3.4.0)
-  - IOSBaiduMapLib (0.1.0)
-  - Masonry (1.1.0)
-  - OpenCV (3.4.6)
+  - IOSBaiduMapLib (0.1.0):
+    - IOSBaiduMapLib/Base (= 0.1.0)
+    - IOSBaiduMapLib/Location (= 0.1.0)
+    - IOSBaiduMapLib/Map (= 0.1.0)
+    - IOSBaiduMapLib/Navi (= 0.1.0)
+    - IOSBaiduMapLib/WalkNavi (= 0.1.0)
+  - IOSBaiduMapLib/Base (0.1.0)
+  - IOSBaiduMapLib/Location (0.1.0)
+  - IOSBaiduMapLib/Map (0.1.0):
+    - IOSBaiduMapLib/Base
+  - IOSBaiduMapLib/Navi (0.1.0):
+    - IOSBaiduMapLib/Map
+  - IOSBaiduMapLib/WalkNavi (0.1.0):
+    - IOSBaiduMapLib/Map
 
 DEPENDENCIES:
-  - BaiduNaviKit-All (= 8.0.0)
   - IOSBaiduMapLib (from `../`)
-
-SPEC REPOS:
-  trunk:
-    - BaiduNaviKit-All
-    - Masonry
-    - OpenCV
 
 EXTERNAL SOURCES:
   IOSBaiduMapLib:
     :path: "../"
 
 SPEC CHECKSUMS:
-  BaiduNaviKit-All: 47a1bf8cf5de4e5ababcd99ac0972bd4c8cce17f
-  IOSBaiduMapLib: 815023c9dc9ca19abff099787f6d40bfdf5faf4f
-  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
-  OpenCV: 1df7b8ab75900ef4365905b989bf60f5ca4101aa
+  IOSBaiduMapLib: 0aa20a785655dacfba995a12bbf989c0377f03f8
 
-PODFILE CHECKSUM: 11bc10ecc3efda262fdecde4f3601f06b1f57266
+PODFILE CHECKSUM: d4bea20eebf454917a3d8794c409885ccea3899f
 
 COCOAPODS: 1.17.0

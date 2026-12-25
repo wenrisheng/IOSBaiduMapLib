@@ -97,14 +97,14 @@ EOM
   esac
 }
 if [[ "$CONFIGURATION" == "Debug" ]]; then
-  install_resource "${PODS_ROOT}/BaiduNaviKit-All/BaiduNaviKit-All/MapSDK/BaiduMapAPI_Map.framework/mapapi.bundle"
-  install_resource "${PODS_ROOT}/BaiduNaviKit-All/BaiduNaviKit-All/NaviSDK/resource/baiduNaviSDK.bundle"
-  install_resource "${PODS_ROOT}/BaiduNaviKit-All/BaiduNaviKit-All/MapSDK/BaiduMapAPI_WalkNavi.framework/navigation.bundle"
+  install_resource "${PODS_ROOT}/../../IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/mapapi.bundle"
+  install_resource "${PODS_ROOT}/../../IOSBaiduMapLib/Frameworks/NaviSDK/NaviResource/baiduNaviSDK.bundle"
+  install_resource "${PODS_ROOT}/../../IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/navigation.bundle"
 fi
 if [[ "$CONFIGURATION" == "Release" ]]; then
-  install_resource "${PODS_ROOT}/BaiduNaviKit-All/BaiduNaviKit-All/MapSDK/BaiduMapAPI_Map.framework/mapapi.bundle"
-  install_resource "${PODS_ROOT}/BaiduNaviKit-All/BaiduNaviKit-All/NaviSDK/resource/baiduNaviSDK.bundle"
-  install_resource "${PODS_ROOT}/BaiduNaviKit-All/BaiduNaviKit-All/MapSDK/BaiduMapAPI_WalkNavi.framework/navigation.bundle"
+  install_resource "${PODS_ROOT}/../../IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/mapapi.bundle"
+  install_resource "${PODS_ROOT}/../../IOSBaiduMapLib/Frameworks/NaviSDK/NaviResource/baiduNaviSDK.bundle"
+  install_resource "${PODS_ROOT}/../../IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/navigation.bundle"
 fi
 
 mkdir -p "${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}"
