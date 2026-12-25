@@ -1,3 +1,29 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:48ac3ebc051550a2c4502c3baa69d4f1c6015401ff19d445a85b76421d3f8879
-size 723
+PODS:
+  - IOSBaiduMapLib (0.1.0):
+    - IOSBaiduMapLib/Base (= 0.1.0)
+    - IOSBaiduMapLib/Location (= 0.1.0)
+    - IOSBaiduMapLib/Map (= 0.1.0)
+    - IOSBaiduMapLib/Navi (= 0.1.0)
+    - IOSBaiduMapLib/WalkNavi (= 0.1.0)
+  - IOSBaiduMapLib/Base (0.1.0)
+  - IOSBaiduMapLib/Location (0.1.0)
+  - IOSBaiduMapLib/Map (0.1.0):
+    - IOSBaiduMapLib/Base
+  - IOSBaiduMapLib/Navi (0.1.0):
+    - IOSBaiduMapLib/Map
+  - IOSBaiduMapLib/WalkNavi (0.1.0):
+    - IOSBaiduMapLib/Map
+
+DEPENDENCIES:
+  - IOSBaiduMapLib (from `../`)
+
+EXTERNAL SOURCES:
+  IOSBaiduMapLib:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  IOSBaiduMapLib: 0aa20a785655dacfba995a12bbf989c0377f03f8
+
+PODFILE CHECKSUM: d4bea20eebf454917a3d8794c409885ccea3899f
+
+COCOAPODS: 1.17.0

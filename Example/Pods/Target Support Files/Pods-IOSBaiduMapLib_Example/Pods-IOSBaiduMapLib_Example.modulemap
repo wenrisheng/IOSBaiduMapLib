@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:876fbe8d1309182f29c19b22da3ddb31c4155eea925c20ed50cd17259067e657
-size 144
+framework module Pods_IOSBaiduMapLib_Example {
+  umbrella header "Pods-IOSBaiduMapLib_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}
