@@ -1,22 +1,3 @@
-/*
- *  BMKActionPaopaoView.h
- *  BMapKit
- *
- *  Copyright 2011 Baidu Inc. All rights reserved.
- *
- */
-
-#import <UIKit/UIKit.h>
-
-/// 该类用于定义一个PaopaoView
-/// 注意：如果在BMKActionPaopaoView中添加手势，会覆盖原本的点击和长按拖动的事件，不推荐这样使用。
-/// 如必须添加，请将手势的delegate设置到BMKActionPaopaoView中。
-@interface BMKActionPaopaoView : UIView
-
-/// 初始化并返回一个BMKActionPaopaoView
-/// @param customView 自定义View，customView＝nil时返回默认的PaopaoView
-/// @return 初始化成功则返回BMKActionPaopaoView,否则返回nil
-- (instancetype)initWithCustomView:(UIView *)customView;
-
-@end
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:fc1b9a17ccf195bfe66367e4b0fc71885843dc2a8f563338b506e680660f755c
+size 690

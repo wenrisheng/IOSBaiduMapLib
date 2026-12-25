@@ -1,28 +1,3 @@
-/*
- *  BMKGroundOverlayView.h
- *  BMapKit
- *
- *  Copyright 2013 Baidu Inc. All rights reserved.
- *
- */
-
-#import "BMKOverlayGLBasicView.h"
-#import "BMKGroundOverlay.h"
-
-NS_ASSUME_NONNULL_BEGIN
-/// 该类用于定义一个BMKGroundOverlayView
-@interface BMKGroundOverlayView : BMKOverlayGLBasicView
-
-/// 根据指定的groundOverlay生成一个View
-/// @param groundOverlay 指定的groundOverlay数据对象
-/// @return 新生成的View
-- (nullable instancetype)initWithGroundOverlay:(BMKGroundOverlay *)groundOverlay;
-
-/// 该View对应的ground数据对象
-@property (nonatomic, readonly) BMKGroundOverlay *groundOverlay;
-
-/// 是否可点击，默认NO
-@property (assign, nonatomic) BOOL isClickable;
-
-@end
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:0c8255cd640143c79ac85dac08bc8706e8b86c763775f38f38cef7899d931321
+size 731

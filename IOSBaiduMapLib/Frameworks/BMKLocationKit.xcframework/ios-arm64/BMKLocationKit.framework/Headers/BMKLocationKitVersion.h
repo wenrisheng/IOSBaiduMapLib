@@ -1,30 +1,3 @@
-//
-//  BMKLocationKitVersion.h
-//  BMKLocationKit
-//
-//  Created by baidu on 17/9/9.
-//  Copyright © 2017年 baidu. All rights reserved.
-//
-
-#ifndef BMKLocationKitVersion_h
-#define BMKLocationKitVersion_h
-
-#import <UIKit/UIKit.h>
-
-/**
- *获取当前定位sdk 的版本号
- *当前定位sdk版本 : 2.1.5
- *@return  返回当前定位sdk 的版本号
- */
-UIKIT_EXTERN NSString* BMKLocationKitVersion();
-
-/**
- *获取当前定位sdk 的float版本号
- *当前定位sdk版本 : 2.15
- *@return  返回当前定位sdk 的float版本号
- */
-UIKIT_EXTERN float BMKLocationKitFloatVersion();
-
-
-
-#endif /* BMKLocationKitVersion_h */
+version https://git-lfs.github.com/spec/v1
+oid sha256:b1ab6ec1d404b55f2f8445d76ab89b644e2e2ccabe11332d36a7da83abe03f96
+size 625

@@ -1,21 +1,3 @@
-//
-//  BNMultipleMapAuthTestProtocol.h
-//  BNOpenKitTest
-//
-//  Created by v_lisisi on 2024/8/16.
-//
-
-#import <Foundation/Foundation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-
-@protocol BNMultipleMapAuthTestProtocol <NSObject>
-
--(UIViewController *)creatViewController;
-
--(void)setIndex:(NSInteger)index;
-
-@end
-
-NS_ASSUME_NONNULL_END
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:bc1788ac59c0fa5b6fe4f8a7d2ac33487cd6104ca76bf02f8e192fbd28965a4f
+size 321

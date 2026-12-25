@@ -1,32 +1,3 @@
-//
-//  BNaviIndoorLocationProtocol.h
-//  BNOpenCommonKit
-//
-//  Created by v_lisisi on 2023/5/24.
-//  Copyright © 2023 Chen,Xintao. All rights reserved.
-//
-
-#ifndef BNaviIndoorLocationProtocol_h
-#define BNaviIndoorLocationProtocol_h
-
-
-/// 百度定位SDK定位类需要支持的协议
-@protocol BMLocationSDKManagerProtocol <NSObject>
-
-- (void)startVdrLocationWithNaviPoints:(NSArray * _Nonnull)naviPoints;
-
-- (void)stopVdrLocation;
-
-@end
-
-@protocol BNaviIndoorLocationProtocol <BMLocationSDKManagerProtocol>
-
-/// 传递定位SDK定位类实例
-/// - Parameter locationManager: 定位类实例
--(void)setLocationManager:(id<BMLocationSDKManagerProtocol>_Nonnull)locationManager;
-
-@end
-
-
-
-#endif /* BNaviIndoorNaviProtocol_h */
+version https://git-lfs.github.com/spec/v1
+oid sha256:98a5612650939f0545c37f8a1ed9762e81c8afbf4c7bfbad853651f4c6e4744f
+size 728

@@ -1,23 +1,3 @@
-//
-//  BMKTextPathMarkerView.h
-//  MapComponent
-//
-//  Created by zhaoxiangru on 2024/3/11.
-//  Copyright © 2024 Baidu. All rights reserved.
-//
-
-#import "BMKGeometryView.h"
-#import "BMKTextPathMarker.h"
-NS_ASSUME_NONNULL_BEGIN
-
-@interface BMKTextPathMarkerView : BMKGeometryView
-/// 该View对应的marker覆盖物
-@property (nonatomic, readonly) BMKTextPathMarker *marker;
-
-/// 根据指定marker覆盖物生成对应的View
-/// @param marker 指定的文字覆盖物
-/// @return 生成的View
-- (nullable instancetype)initWithMarker:(BMKTextPathMarker *)marker;
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:201cd18c18493453625dfb4fce8670e47f9da2a2a5ee9ebb8f31140ac162f87d
+size 593

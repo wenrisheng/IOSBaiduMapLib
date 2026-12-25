@@ -1,36 +1,3 @@
-//
-//  BNUtility.h
-//  BNOpenKit
-//
-//  Created by linbiao on 2019/3/19.
-//  Copyright © 2019年 Chen,Xintao. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-#import <CoreLocation/CLLocation.h>
-NS_ASSUME_NONNULL_BEGIN
-
-
-/// 工具类
-@interface BNUtility : NSObject
-
-/**
- 获取设备cuid
- 
- @return  设备cuid值
- */
-+ (NSString*)getLBSCuid;
-
-/**
- coordinate conversion
- 
- @param coordinate in wgs84ll standard
- @return coordinate in BD09ll standard
- */
-+ (CLLocationCoordinate2D)convertToBD09MCWithWGS84ll:(CLLocationCoordinate2D)coordinate;
-
-///  @return coordinate  wgs84ll
-+ (CLLocationCoordinate2D)convertFrombd09llToWGS84ll:(CLLocationCoordinate2D)coordinate;
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:0c831b29c5ab80f7a0739cc75136aaf0cc3dc0b3eb4a8b761431b6c5c03fd807
+size 708

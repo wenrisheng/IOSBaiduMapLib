@@ -1,6 +1,3 @@
-framework module BaiduMapAPI_Utils {
-  umbrella header "BMKUtilsComponent.h"
-
-  export *
-  module * { export * }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:703d3851a5c87670364f25f870de40a71bb546e33a50c4952abbc6c8cbc199ae
+size 115

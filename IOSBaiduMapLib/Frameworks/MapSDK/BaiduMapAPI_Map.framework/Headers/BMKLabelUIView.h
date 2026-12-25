@@ -1,20 +1,3 @@
-//
-//  BMKLabelUIView.h
-//  MapComponent
-//
-//  Created by zhaoxiangru on 2024/3/12.
-//  Copyright © 2024 Baidu. All rights reserved.
-//
-
-#import "BMKBaseUIView.h"
-#import "BMKTextStyle.h"
-
-NS_ASSUME_NONNULL_BEGIN
-
-@interface BMKLabelUIView : BMKBaseUIView
-@property (nonatomic, strong) NSString *text;
-@property (nonatomic, assign) int maxLines;    // @Default 20
-@property (nonatomic, strong) BMKTextStyle *style;
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:c24a192d68ded2e09d353f5681980e4cf09d78bc6b100786b29dabbbdc3b089e
+size 445

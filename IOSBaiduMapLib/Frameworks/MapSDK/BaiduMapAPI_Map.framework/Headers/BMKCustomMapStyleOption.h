@@ -1,21 +1,3 @@
-//
-//  BMKCustomMapOption.h
-//  MapComponent
-//
-//  Created by zhaoxiangru on 2019/9/10.
-//  Copyright © 2019 Baidu. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-@interface BMKCustomMapStyleOption : NSObject
-
-/// 个性化地图样式ID，可从百度地图开放平台控制台http://lbsyun.baidu.com/apiconsole/custommap获取个性化样式ID
-@property(nonatomic, copy) NSString *customMapStyleID;
-
-/// 个性化地图文件路径，通过id加载失败时，将会从本地加载此路径下的个性化样式
-@property(nonatomic, copy, nullable) NSString *customMapStyleFilePath;
-
-@end
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:f62dc3911a1ace2d6612dbb3b2718e5e822759f2d65022d353e72524338f8770
+size 653

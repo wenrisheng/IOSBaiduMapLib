@@ -1,26 +1,3 @@
-//
-//  BMK3DModelOverlayView.h
-//  MapComponent
-//
-//  Created by zhaoxiangru on 2021/4/28.
-//  Copyright © 2021 Baidu. All rights reserved.
-//
-
-#import "BMKOverlayGLBasicView.h"
-#import "BMK3DModelOverlay.h"
-
-NS_ASSUME_NONNULL_BEGIN
-
-@interface BMK3DModelOverlayView : BMKOverlayGLBasicView
-// 模型是否可点击，默认NO
-@property (nonatomic, assign) BOOL isClickable;
-/// 模型是否可长按拖拽移动，默认NO。且isClickable为YES时生效。
-@property (nonatomic, assign, getter=isDraggable) BOOL draggable;
-
-- (nullable instancetype)initWith3DModelOverlay:(BMK3DModelOverlay *)modelOverlay;
-
-/// 该View对应的3DModel数据对象
-@property (nonatomic, readonly) BMK3DModelOverlay *modelOverlay;
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:eee5e0dbce0d0b885c371cbaf41af9ca7ba8240d78016622a656da9464e6ab1b
+size 745

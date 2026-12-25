@@ -1,20 +1,3 @@
-//
-//  BMKImageUIView.h
-//  MapComponent
-//
-//  Created by zhaoxiangru on 2024/3/12.
-//  Copyright © 2024 Baidu. All rights reserved.
-//
-
-#import "BMKBaseUIView.h"
-
-NS_ASSUME_NONNULL_BEGIN
-
-@interface BMKImageUIView : BMKBaseUIView
-// 设置图片前先设置图片大小类型sizeType，默认为BMKOverlaySizeAdapt
-@property (nonatomic, strong) UIImage *image;
-@property (nonatomic, strong) UIImage *maskImage;
-@property (nonatomic, strong) UIColor *color;
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:a5ada556feeff677bf9cfd4f460f63abb571c20dd5f676dbf8bdcaa5a1d662a3
+size 488

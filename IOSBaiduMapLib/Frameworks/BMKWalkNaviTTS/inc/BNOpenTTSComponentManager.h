@@ -1,23 +1,3 @@
-//
-//  BNOpenTTSComponentManager.h
-//  BNOpenTTSComponent
-//
-//  Created by chenxintao01 on 2023/1/9.
-//
-
-#import <Foundation/Foundation.h>
-#import "BNOpenTTComponentProtocol.h"
-
-NS_ASSUME_NONNULL_BEGIN
-
-#define BNOpenTTSComponentInstance      ([[BNOpenTTSComponentManager shareInstance] getTTSComponent])
-
-@interface BNOpenTTSComponentManager : NSObject
-
-+ (instancetype)shareInstance;
-
-- (id<BNOpenTTComponentProtocol>)getTTSComponent;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:a352f11703bffc936c012c404f007c0da7875dfde44028babe5d16158b80dc31
+size 467

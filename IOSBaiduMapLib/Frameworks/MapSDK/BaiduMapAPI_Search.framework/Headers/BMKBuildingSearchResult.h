@@ -1,30 +1,3 @@
-//
-//  BMKBuildingSearchResult.h
-//  BaiduMapAPI_Search
-//
-//  Created by zhangbaojin on 2021/4/19.
-//  Copyright © 2021 Baidu. All rights reserved.
-//
-
-#import <BaiduMapAPI_Base/BMKTypes.h>
-
-NS_ASSUME_NONNULL_BEGIN
-
-/// 建筑物返回结果类
-@interface BMKBuildingSearchResult : NSObject
-
-/// 位置与建筑物的关系(1：在建筑物里面；0：在建筑物外面)
-@property (nonatomic, assign) int relation;
-
-/// 点距离建筑物最近距离，单位：米
-/// 注：点在建筑物里面内则返回0
-@property (nonatomic, assign) int distance;
-
-/// 建筑物返回结果列表
-@property (nonatomic, copy) NSArray<BMKBuildInfo *> *buildingList;
-
-@end
-
-
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:0284a8fbf021b1272d6fec77488ba60146fccad437c027a3a8c84e8e0442068a
+size 690

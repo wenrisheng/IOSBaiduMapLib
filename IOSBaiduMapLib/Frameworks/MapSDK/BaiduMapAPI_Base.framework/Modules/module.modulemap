@@ -1,6 +1,3 @@
-framework module BaiduMapAPI_Base {
-  umbrella header "BMKBaseComponent.h"
-
-  export *
-  module * { export * }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0ccf2c1f2e6ef69fd679afc80976938e6aea33678d431016c44fd5cf9d0ffc40
+size 113

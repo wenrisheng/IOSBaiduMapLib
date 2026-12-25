@@ -1,22 +1,3 @@
-//
-//  BNKMainMapViewProtocol.h
-//  NaviDemo
-//
-//  Created by v_lisisi on 2024/12/26.
-//  Copyright © 2024 v_qinruiguang. All rights reserved.
-// 专业导航中 地图类
-
-#import <Foundation/Foundation.h>
-#import "BNKMapViewDelegate.h"
-#import <BaiduMapAPI_Map/BMKMapView.h>
-#import <UIKit/UIKit.h>
-
-@interface BNKMainMapView : BMKMapView<BNKMapViewProtocol>
-
-/// 设置logo、比例尺的位置。
-@property (nonatomic, assign) CGPoint logoTopLeftPosition;
-/// 获取logo、比例尺的大小。
-@property (nonatomic, assign, readonly) CGSize logoSize;
-
-@end
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:c274f599211f1ae7febd4fc93c24306b96137bfe2c3238ef95e3b86dd80ca39d
+size 565

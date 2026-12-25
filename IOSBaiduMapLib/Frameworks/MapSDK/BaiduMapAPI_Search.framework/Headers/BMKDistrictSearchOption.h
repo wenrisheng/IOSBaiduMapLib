@@ -1,17 +1,3 @@
-//
-//  BMKDistrictSearchOption.h
-//  BaiduMapAPI_Search
-//
-//  Created by DanielBey on 2019/1/23.
-//  Copyright © 2019 Baidu. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-/// 行政区域检索信息
-@interface BMKDistrictSearchOption : NSObject
-/// 城市名字（必须）
-@property (nonatomic, copy) NSString *city;
-/// 区县名字（可选）
-@property (nonatomic, copy) NSString *district;
-@end
+version https://git-lfs.github.com/spec/v1
+oid sha256:1ea5115f6958ac34125685592e30d322ded594a73e5a78992dc5f4abe8e0c3cb
+size 417

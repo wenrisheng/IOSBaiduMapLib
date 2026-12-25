@@ -1,16 +1,3 @@
-//
-//  BMKLocationComponent.h
-//  LocationComponent
-//
-//  Created by Baidu on 3/31/14.
-//  Copyright (c) 2014 baidu. All rights reserved.
-//
-
-#import "BMKLocationManager.h"
-#import "BMKLocationKitVersion.h"
-#import "BMKLocationPoi.h"
-#import "BMKLocation.h"
-#import "BMKGeoFenceRegion.h"
-#import "BMKGeoFenceManager.h"
-#import "BMKLocationReGeocode.h"
-#import "BMKLocationAuth.h"
+version https://git-lfs.github.com/spec/v1
+oid sha256:00bdbe6c09ece6c2f64bb869d7c9ee90e4247c5f03ce368b0c61ab47c7077345
+size 381

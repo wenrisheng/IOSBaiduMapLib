@@ -1,24 +1,3 @@
-//
-//  BNaviFinishPageModel.h
-//  baiduNaviSDK
-//
-//  Created by baidu on 2017/8/29.
-//  Copyright © 2017年 baidu. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-extern NSString* BNaviOverSpeedCountKey;//超速
-extern NSString* BNaviAverageSpeedKey;//平均速度
-extern NSString* BNaviMaximumSpeedKey;//最大速度
-extern NSString* BNaviMileageKey;//行驶里程
-extern NSString* BNaviPassTimeKey;//行驶时间
-
-
-/// 导航结束时导航信息model
-@interface BNaviFinishPageModel : NSObject
-/*
- @method 获取导航的基础信息：平均速度，最大速度，行驶里程，行驶时间
- */
-+ (NSDictionary *)naviInfo;
-
-@end
+version https://git-lfs.github.com/spec/v1
+oid sha256:808e083758eff1156dd0746b9aad4c2a88c756c29e742cd68620a23655e74fce
+size 648

@@ -1,28 +1,3 @@
-//
-//  Masonry.h
-//  Masonry
-//
-//  Created by Jonas Budelmann on 20/07/13.
-//  Copyright (c) 2013 cloudling. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-//! Project version number for Masonry.
-FOUNDATION_EXPORT double MasonryVersionNumber;
-
-//! Project version string for Masonry.
-FOUNDATION_EXPORT const unsigned char MasonryVersionString[];
-
-#import "MASUtilities.h"
-#import "View+MASAdditions.h"
-#import "View+MASShorthandAdditions.h"
-#import "NSArray+MASAdditions.h"
-#import "NSArray+MASShorthandAdditions.h"
-#import "MASConstraint.h"
-#import "MASCompositeConstraint.h"
-#import "MASViewAttribute.h"
-#import "MASViewConstraint.h"
-#import "MASConstraintMaker.h"
-#import "MASLayoutConstraint.h"
-#import "NSLayoutConstraint+MASDebugAdditions.h"
+version https://git-lfs.github.com/spec/v1
+oid sha256:37680945db766c5f2b2e20d42608a77adcc69db09bbc3e50e8996f8281d27f6f
+size 762

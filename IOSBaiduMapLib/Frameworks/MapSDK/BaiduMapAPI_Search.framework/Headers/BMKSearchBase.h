@@ -1,18 +1,3 @@
-//
-//  BMKSearchBase.h
-//  SearchComponent
-//
-//  Created by wzy on 15/9/9.
-//  Copyright © 2015年 baidu. All rights reserved.
-//
-
-#ifndef BMKSearchBase_h
-#define BMKSearchBase_h
-#import <BaiduMapAPI_Base/BMKTypes.h>
-///检索服务基类
-@interface BMKSearchBase : NSObject
-
-@end
-
-
-#endif /* BMKSearchBase_h */
+version https://git-lfs.github.com/spec/v1
+oid sha256:03be56cce42b3371fefb6f3ea8f9452b1c265ee6a8cae10348d994e5c519b891
+size 314

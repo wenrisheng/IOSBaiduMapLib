@@ -1,22 +1,3 @@
-//
-//  BMKBuildingSearchOption.h
-//  BaiduMapAPI_Search
-//
-//  Created by zhangbaojin on 2021/4/19.
-//  Copyright © 2021 Baidu. All rights reserved.
-//
-
-#import <CoreLocation/CoreLocation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-
-/// 建筑物请求信息类
-@interface BMKBuildingSearchOption : NSObject
-
-/// 待解析的经纬度坐标（必选）
-@property (nonatomic, assign) CLLocationCoordinate2D location;
-
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:1c83b8c9a929ce87e49f234cd86a3d17cbda3628e9a8372b09f8b46dec97d55d
+size 431

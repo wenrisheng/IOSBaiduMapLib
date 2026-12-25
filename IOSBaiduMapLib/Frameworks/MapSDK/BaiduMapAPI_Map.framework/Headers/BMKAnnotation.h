@@ -1,29 +1,3 @@
-//
-//  BMKAnnotation.h
-//  BMapKit
-//
-//  Copyright 2011 Baidu Inc. All rights reserved.
-//
-
-#import <CoreLocation/CoreLocation.h>
-#import <Foundation/Foundation.h>
-
-/// 该类为标注点的protocol，提供了标注类的基本信息函数
-@protocol BMKAnnotation <NSObject, NSCopying>
-
-/// 标注view中心坐标.
-@property (nonatomic, readonly) CLLocationCoordinate2D coordinate;
-
-@optional
-
-/// 获取annotation标题
-- (NSString *)title;
-
-/// 获取annotation副标题
-- (NSString *)subtitle;
-
-/// 设置标注的坐标，在拖拽时会被调用.
-/// @param newCoordinate 新的坐标值
-- (void)setCoordinate:(CLLocationCoordinate2D)newCoordinate;
-
-@end
+version https://git-lfs.github.com/spec/v1
+oid sha256:8cf934579ae452416cf8d72e3cd8631e9e70a2d73db6d9e095d642ce2d7a71e3
+size 662

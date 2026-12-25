@@ -1,18 +1,3 @@
-//
-//  BMKTextMarkerView.h
-//  MapComponent
-//
-//  Created by zhaoxiangru on 2024/3/11.
-//  Copyright © 2024 Baidu. All rights reserved.
-//
-
-#import "BMKBaseMarkerView.h"
-#import "BMKTextMarker.h"
-
-NS_ASSUME_NONNULL_BEGIN
-
-@interface BMKTextMarkerView : BMKBaseMarkerView
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:92a5ae353a50452749cce17cd978068c25802df0b622bad9074e61e1e990837d
+size 302

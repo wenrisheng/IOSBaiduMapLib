@@ -1,26 +1,3 @@
-//
-//  MASCompositeConstraint.h
-//  Masonry
-//
-//  Created by Jonas Budelmann on 21/07/13.
-//  Copyright (c) 2013 cloudling. All rights reserved.
-//
-
-#import "MASConstraint.h"
-#import "MASUtilities.h"
-
-/**
- *	A group of MASConstraint objects
- */
-@interface MASCompositeConstraint : MASConstraint
-
-/**
- *	Creates a composite with a predefined array of children
- *
- *	@param	children	child MASConstraints
- *
- *	@return	a composite constraint
- */
-- (id)initWithChildren:(NSArray *)children;
-
-@end
+version https://git-lfs.github.com/spec/v1
+oid sha256:ed387a77c1af8ae50692ce184837ce75f06e955963333d843ba34acf01c259e7
+size 494

@@ -1,23 +1,3 @@
-//
-//  BMKUtilsComponent.h
-//  baiduMapSdk
-//
-//  Created by baidu on 14-4-22.
-//  Copyright (c) 2014年 baidu. All rights reserved.
-//
-#ifndef BMKUtilsComponent_h
-#define BMKUtilsComponent_h
-
-#import "BMKGeometry.h"
-#import "BMKNavigation.h"
-#import "BMKOpenPoi.h"
-#import "BMKOpenRoute.h"
-#import "BMKOpenPoiOption.h"
-#import "BMKOpenRouteOption.h"
-#import "BMKFavPoiManager.h"
-#import "BMKUtilsVersion.h"
-#import "BMKOpenPanorama.h"
-
-#endif /* BMKUtilsComponent_h */
-
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:84a24ece3c5dbc013ae8b9d56e01cdab739824ef087813b95103f3e8c22df92d
+size 472

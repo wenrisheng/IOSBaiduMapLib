@@ -1,6 +1,3 @@
-framework module Masonry {
-  umbrella header "Masonry.h"
-
-  export *
-  module * { export * }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d6a087de02b56e4fd63e9ef657dec79205f62f21c9346865b65f6783cf1c390b
+size 95

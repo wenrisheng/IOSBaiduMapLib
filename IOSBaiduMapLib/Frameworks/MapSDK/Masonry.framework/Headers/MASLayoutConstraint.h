@@ -1,22 +1,3 @@
-//
-//  MASLayoutConstraint.h
-//  Masonry
-//
-//  Created by Jonas Budelmann on 3/08/13.
-//  Copyright (c) 2013 Jonas Budelmann. All rights reserved.
-//
-
-#import "MASUtilities.h"
-
-/**
- *	When you are debugging or printing the constraints attached to a view this subclass
- *  makes it easier to identify which constraints have been created via Masonry
- */
-@interface MASLayoutConstraint : NSLayoutConstraint
-
-/**
- *	a key to associate with this constraint
- */
-@property (nonatomic, strong) id mas_key;
-
-@end
+version https://git-lfs.github.com/spec/v1
+oid sha256:56263c9fa61b3ff5706883d7b8e6a347b201eca0efc764f8bf3c7ea0316d91e1
+size 505
