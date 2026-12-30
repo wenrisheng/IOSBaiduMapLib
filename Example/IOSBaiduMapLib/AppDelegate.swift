@@ -36,8 +36,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         return true
     }
     
-    func sss(mapView: BMKMapView) {
-        
+    func sss(mapView: BMKMapView, locationManager: BMKLocationManager) {
+        mapView.mapType = BMKMapType.satellite
+        mapView.show(BMKMapParticleEffectSnow)
+
     }
 
     func applicationWillResignActive(_ application: UIApplication) {

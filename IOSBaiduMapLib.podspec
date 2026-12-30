@@ -89,9 +89,12 @@ Pod::Spec.new do |s|
   s.subspec 'Navi' do |ss|
     ss.dependency 'IOSBaiduMapLib/Map'
 
-    ss.ios.source_files        = 'IOSBaiduMapLib/Frameworks/NaviSDK/inc/*.{h}'
-    ss.ios.public_header_files = 'IOSBaiduMapLib/Frameworks/NaviSDK/inc/*.{h}'
-    ss.ios.vendored_libraries  = 'IOSBaiduMapLib/Frameworks/NaviSDK/libbaiduNaviOpenSDK.a'
+#    ss.ios.source_files        = 'IOSBaiduMapLib/Frameworks/NaviSDK/inc/*.{h}'
+#    ss.ios.public_header_files = 'IOSBaiduMapLib/Frameworks/NaviSDK/inc/*.{h}'
+#    ss.ios.vendored_libraries  = 'IOSBaiduMapLib/Frameworks/NaviSDK/libbaiduNaviOpenSDK.a'
+    ss.ios.vendored_frameworks = 'IOSBaiduMapLib/Frameworks/MapSDK/BaiduNaviSDK.framework'
+    ss.ios.source_files        = 'IOSBaiduMapLib/Frameworks/MapSDK/BaiduNaviSDK.framework/Headers/*.h'
+    ss.ios.public_header_files = 'IOSBaiduMapLib/Frameworks/MapSDK/BaiduNaviSDK.framework/Headers/*.h'
     ss.ios.resources           = ['IOSBaiduMapLib/Frameworks/NaviSDK/NaviResource/baiduNaviSDK.bundle']
   end
 

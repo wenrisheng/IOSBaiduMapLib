@@ -1,1 +1,0 @@
-../../../../../IOSBaiduMapLib/Frameworks/NaviSDK/inc/BNStrategyManagerProtocol.h

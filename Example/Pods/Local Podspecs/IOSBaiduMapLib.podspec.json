@@ -88,9 +88,9 @@
         "IOSBaiduMapLib/Map": []
       },
       "ios": {
-        "source_files": "IOSBaiduMapLib/Frameworks/NaviSDK/inc/*.{h}",
-        "public_header_files": "IOSBaiduMapLib/Frameworks/NaviSDK/inc/*.{h}",
-        "vendored_libraries": "IOSBaiduMapLib/Frameworks/NaviSDK/libbaiduNaviOpenSDK.a",
+        "vendored_frameworks": "IOSBaiduMapLib/Frameworks/MapSDK/BaiduNaviSDK.framework",
+        "source_files": "IOSBaiduMapLib/Frameworks/MapSDK/BaiduNaviSDK.framework/Headers/*.h",
+        "public_header_files": "IOSBaiduMapLib/Frameworks/MapSDK/BaiduNaviSDK.framework/Headers/*.h",
         "resources": [
           "IOSBaiduMapLib/Frameworks/NaviSDK/NaviResource/baiduNaviSDK.bundle"
         ]
