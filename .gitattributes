@@ -1,23 +1,8 @@
-# 仅百度 iOS SDK 的大体积二进制与资源文件使用 Git LFS，避免超过 GitHub 100MB 单文件限制
-# 工程文件与源码（xcworkspace / pbxproj / swift / podspec 等）保持普通 Git 存储
-IOSBaiduMapLib/Frameworks/**/*.a filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/*.metallib filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/*.dat filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/*.wav filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/*.rs filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/BaiduMapAPI_Base filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/BaiduMapAPI_Map filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/BaiduMapAPI_Search filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/BaiduMapAPI_Utils filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/BaiduMapAPI_WalkNavi filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/Masonry filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/opencv2 filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/BMKLocationKit filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/BaiduNaviSDK filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/CodeDirectory filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/CodeRequirements filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/CodeResources filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/CodeSignature filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/keyword filter=lfs diff=lfs merge=lfs -text
-IOSBaiduMapLib/Frameworks/**/tagvalue filter=lfs diff=lfs merge=lfs -text
+# 仅 6 个超过 GitHub 100MB 单文件限制的百度 SDK 核心二进制使用 Git LFS
+# 其余小文件（头文件、modulemap、资源、签名、工程与源码）均为普通 Git 存储
+IOSBaiduMapLib/Frameworks/BMKWalkNaviTTS/libBNOpenTTSComponent.a filter=lfs diff=lfs merge=lfs -text
+IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/BaiduMapAPI_Base filter=lfs diff=lfs merge=lfs -text
+IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/BaiduMapAPI_Map filter=lfs diff=lfs merge=lfs -text
+IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/BaiduMapAPI_WalkNavi filter=lfs diff=lfs merge=lfs -text
+IOSBaiduMapLib/Frameworks/MapSDK/opencv/opencv2.framework/opencv2 filter=lfs diff=lfs merge=lfs -text
+IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/BaiduNaviSDK filter=lfs diff=lfs merge=lfs -text
