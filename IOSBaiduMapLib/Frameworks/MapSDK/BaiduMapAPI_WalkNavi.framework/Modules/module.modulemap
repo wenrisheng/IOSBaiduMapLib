@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:bd1a404e5d375696cc0573cffd656e1644957e8bc2016a5740af48653ed2f220
-size 121
+framework module BaiduMapAPI_WalkNavi {
+  umbrella header "BMKWalkNaviComponent.h"
+
+  export *
+  module * { export * }
+}
