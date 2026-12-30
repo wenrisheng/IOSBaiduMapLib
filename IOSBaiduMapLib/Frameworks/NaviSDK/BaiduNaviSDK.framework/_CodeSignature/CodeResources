@@ -168,6 +168,10 @@
 		<data>
 		yhnBbN8M1tM47+HCIXIC55nH0og=
 		</data>
+		<key>Headers/BaiduNaviSDK.h</key>
+		<data>
+		diBIG/6AWzUkuklhT4D5txsPFLk=
+		</data>
 		<key>Info.plist</key>
 		<data>
 		BQEmggMViSWuyb6dSfJ0DiUKe70=
@@ -182,7 +186,7 @@
 		</data>
 		<key>Modules/BaiduNaviSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		ovvQdg5cRPsS9x70r+YjWOhH5W8=
+		IaZ0g6RvTNXwoSthTqAR3zbmyMQ=
 		</data>
 		<key>Modules/BaiduNaviSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -190,11 +194,15 @@
 		</data>
 		<key>Modules/BaiduNaviSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		ovvQdg5cRPsS9x70r+YjWOhH5W8=
+		IaZ0g6RvTNXwoSthTqAR3zbmyMQ=
 		</data>
 		<key>Modules/BaiduNaviSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		+bEbijeD+PSoj3LukuZMduzbW74=
+		EqlGJKaLrWhZqeNy+sywmncvGq8=
+		</data>
+		<key>Modules/module.modulemap</key>
+		<data>
+		Ii3JXgp0Bxp7ZEFbktSt7FnNROQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -486,6 +494,13 @@
 			cG0vbIE3bUi9xmsLf0rPw45/idi0AKrLDUJq/A2uCgM=
 			</data>
 		</dict>
+		<key>Headers/BaiduNaviSDK.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Yx+ktsYeGQhZE5V+p71e94MSGXnUAFGFhGuVzJzTyoE=
+			</data>
+		</dict>
 		<key>Modules/BaiduNaviSDK.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
@@ -504,7 +519,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yui4Y4yF6gwG5b7nCof8XZRYQz2a/g8mG0TvE5tZ/4A=
+			dFVSfMlt8asZnbqGQJOqJSo0TwCArjJQIs8EWJ6yyy4=
 			</data>
 		</dict>
 		<key>Modules/BaiduNaviSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -518,14 +533,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yui4Y4yF6gwG5b7nCof8XZRYQz2a/g8mG0TvE5tZ/4A=
+			dFVSfMlt8asZnbqGQJOqJSo0TwCArjJQIs8EWJ6yyy4=
 			</data>
 		</dict>
 		<key>Modules/BaiduNaviSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			97kE4m2rrWvffJsWHHU73MBN0m6oiW5l6tfGSqsR2P8=
+			sxnt/XEAg7pj4srT1Kiyrp4t+MVLagrx/Eo/pO/9g7g=
+			</data>
+		</dict>
+		<key>Modules/module.modulemap</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ogvOIVM2Cx+iLI6PmvW7PP1dU/M3QlX4ULwkN6wmHZE=
 			</data>
 		</dict>
 	</dict>

@@ -1,0 +1,6 @@
+framework module BaiduNaviSDK {
+  umbrella header "BaiduNaviSDK.h"
+
+  export *
+  module * { export * }
+}

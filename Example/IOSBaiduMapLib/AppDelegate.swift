@@ -10,9 +10,11 @@ import UIKit
 import BaiduMapAPI_Base
 import BaiduMapAPI_Map
 import BMKLocationKit
+import BaiduNaviSDK
+
 
 @UIApplicationMain
-class AppDelegate: UIResponder, UIApplicationDelegate {
+class AppDelegate: UIResponder, UIApplicationDelegate, BNNaviRoutePlanDelegate {
 
     var window: UIWindow?
     var mapManager: BMKMapManager?
@@ -33,8 +35,67 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             NSLog("启动引擎失败")
         }
         
+        BNaviService.setAgreePrivacy(true)
+   
+            BNaviService.getInstance().initNaviService(Dictionary()) {
+                   BNaviService.getInstance().authorizeNaviAppKey("你的key") { succ in
+                       
+                   }
+                   BNaviService.getInstance().authorizeTTSAppId("appId", apiKey: "apikey", secretKey: "secretKey") { isSuc in
+                       
+                   }
+            } fail: {
+                   
+            }
+        
         return true
     }
+    
+    
+    func starNavi() {
+        ///起点
+        let starNode =  BNRoutePlanNode.init()
+        let position = BNPosition.init()
+        position.x = 113.948682
+        position.y = 22.530758
+        starNode.pos = position
+        starNode.title = "我的位置"
+        starNode.pos.eType = BNCoordinate_BaiduMapSDK
+        /// 途经点
+        let viaNode =  BNRoutePlanNode.init()
+        let viaNodePosition = BNPosition.init()
+        viaNodePosition.x = 113.980583
+        viaNodePosition.y = 22.542891
+        viaNode.pos = viaNodePosition
+        viaNode.title = "世界之窗"
+        viaNode.uid = "e41eb1fb40abb0b82fb96db2";
+        viaNode.pos.eType = BNCoordinate_BaiduMapSDK
+        ///终点
+        let endNode =  BNRoutePlanNode.init()
+        let endPosition = BNPosition.init()
+        endPosition.x = 114.035529
+        endPosition.y = 22.615108
+        endNode.title = "深圳北站"
+        endNode.uid = "6f6241e3c05ab1a093114c5e"
+        endNode.pos = endPosition
+        endNode.pos.eType = BNCoordinate_BaiduMapSDK
+         BNaviService.getInstance().routePlanManager()?.startNaviRoutePlan(BNRoutePlanMode_Recommend, naviNodes: [starNode, viaNode, endNode], time: nil, delegete: self, userInfo: [BNaviTripTypeKey:BN_NaviTypeReal.rawValue])
+    }
+    
+    func routePlanDidFinished(_ userInfo: [AnyHashable : Any]!) {
+        // 路径规划成功，跳转导航页面（BNaviService_UI == [BNaviService.getInstance() uiManager]）
+        // extParams 中 BNaviUI_NormalNavi_TypeKey 指定导航类型：真实导航 / 模拟导航 / 货车导航
+        BNaviService.getInstance().uiManager().showPage(
+            BNaviUI_NormalNavi,
+            delegate: self,
+            extParams: [BNaviUI_NormalNavi_TypeKey: BN_NaviTypeReal.rawValue]
+        )
+    }
+    
+    func routePlanDidFailedWithError(_ error: (any Error)!, andUserInfo userInfo: [AnyHashable : Any]! = [:]) {
+        NSLog("路线规划失败: %@", error.localizedDescription)
+    }
+    
     
     func sss(mapView: BMKMapView, locationManager: BMKLocationManager) {
         mapView.mapType = BMKMapType.satellite
@@ -88,6 +149,21 @@ extension AppDelegate: BMKGeneralDelegate {
         } else {
             NSLog("百度地图鉴权成功")
         }
+    }
+}
+
+extension AppDelegate: BNNaviUIManagerDelegate {
+    // 导航页面的调起 controller，不实现时默认为最上层的 controller
+    func naviPresentedViewController() -> Any? {
+        return window?.rootViewController?.presentedViewController ?? window?.rootViewController
+    }
+
+    func willExitPage(_ pageType: BNaviUIType, extraInfo: [AnyHashable : Any]?) {
+        NSLog("即将退出导航页面: %ld", pageType.rawValue)
+    }
+
+    func onExitPage(_ pageType: BNaviUIType, extraInfo: [AnyHashable : Any]?) {
+        NSLog("已退出导航页面: %ld", pageType.rawValue)
     }
 }
 
