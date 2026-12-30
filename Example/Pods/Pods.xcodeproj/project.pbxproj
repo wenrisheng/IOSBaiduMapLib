@@ -26,7 +26,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		29FFC1F052392593CC3264D4A3C729C3 /* PBXContainerItemProxy */ = {
+		2B014A325C0951C8C5209C77897FA647 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -36,150 +36,192 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		040882A50A5A5D524B4C6F2497832FAD /* BMKText.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKText.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKText.h; sourceTree = "<group>"; };
-		05197719E95E0C5A014A66691059FB8D /* opencv2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = opencv2.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/opencv/opencv2.framework; sourceTree = "<group>"; };
-		0589E06A237EC64FF5AFA94EA575D784 /* BMKHexagonHeatMap.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKHexagonHeatMap.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKHexagonHeatMap.h; sourceTree = "<group>"; };
-		067CDBB463E5FBF5DE05AF365AC9453B /* BMKMultiNaviView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiNaviView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKMultiNaviView.h; sourceTree = "<group>"; };
-		0A29E8C8B21788750DBF3716A750A766 /* BMKLicenseAuthorizeManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKLicenseAuthorizeManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKLicenseAuthorizeManager.h; sourceTree = "<group>"; };
-		0BF563BB915A0A74E4ED7B2E4DA3AF8A /* BMKBaseIndoorMapInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseIndoorMapInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBaseIndoorMapInfo.h; sourceTree = "<group>"; };
-		0C5C678C35C59DD71D141572B86D0C5D /* BMKTraceOverlayOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTraceOverlayOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTraceOverlayOption.h; sourceTree = "<group>"; };
-		0CA9D72193A97C5F92BFE2A323E89A9C /* BMKWalkNavigationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNavigationManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNavigationManager.h; sourceTree = "<group>"; };
-		0CDE4497CD807D2BD3A20D788C11E55A /* BMKCycleNaviLaunchParam.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCycleNaviLaunchParam.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKCycleNaviLaunchParam.h; sourceTree = "<group>"; };
-		0DCE79363E8D09492D75D5AF803E0BB3 /* BMKTextPathMarkerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextPathMarkerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextPathMarkerView.h; sourceTree = "<group>"; };
-		0F32A7DE38CDD24185BBF863C4D472FF /* BMKMultiPointOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiPointOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiPointOverlayView.h; sourceTree = "<group>"; };
-		150154B2BDBC7136624E1D87D49DFFE7 /* BMKGeometryView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGeometryView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGeometryView.h; sourceTree = "<group>"; };
-		15E0DDC5F6341D63B6F232A56FA79C93 /* BMKMultiPoint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiPoint.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiPoint.h; sourceTree = "<group>"; };
-		16276BF5368EDE99D395207D8395E103 /* BMKWalkNavigationNPCOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNavigationNPCOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNavigationNPCOption.h; sourceTree = "<group>"; };
-		1788891DEF60A96A95567B9693B0A534 /* BMKOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOverlay.h; sourceTree = "<group>"; };
-		17CA70C197579143105996654AC9E8FB /* BMKLabelUIView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKLabelUIView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKLabelUIView.h; sourceTree = "<group>"; };
+		054CB865A30132F1FB9AB12929CB1983 /* BMKActionPaopaoView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKActionPaopaoView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKActionPaopaoView.h; sourceTree = "<group>"; };
+		05B86785C433FA710CD4FD809A23AE5A /* BNMultiMapManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNMultiMapManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNMultiMapManagerProtocol.h; sourceTree = "<group>"; };
+		05FD9003B63DB68294C972005353731C /* BMKTextMarker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextMarker.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextMarker.h; sourceTree = "<group>"; };
+		064AA5001655C506DC0384F05EC827D2 /* BMKBaseIndoorMapInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseIndoorMapInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBaseIndoorMapInfo.h; sourceTree = "<group>"; };
+		06DD9C01263A4658932E3C61EEA64F87 /* BNDriveLimitLineManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNDriveLimitLineManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNDriveLimitLineManagerProtocol.h; sourceTree = "<group>"; };
+		086FF98ECA85828662A672813487646B /* BMKOfflineMapType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOfflineMapType.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOfflineMapType.h; sourceTree = "<group>"; };
+		09A4B58D0FEF99EE41DE444BD65D97A0 /* BMKGroundOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGroundOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGroundOverlay.h; sourceTree = "<group>"; };
+		0AF2627427464FD14F923E88F1E009FB /* BMKHexagonHeatMap.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKHexagonHeatMap.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKHexagonHeatMap.h; sourceTree = "<group>"; };
+		0AFA6AB1FB77248D4C15122221BCC4CF /* BNUIManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNUIManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNUIManagerProtocol.h; sourceTree = "<group>"; };
+		0B32E717FD400B48E929D2E295E6034C /* IOSBaiduMapLib-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "IOSBaiduMapLib-xcframeworks.sh"; sourceTree = "<group>"; };
+		0C744A0D94A41673D91368005CCEE578 /* BMKWalkNaviComponent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNaviComponent.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNaviComponent.h; sourceTree = "<group>"; };
+		0CA797507793D3A1025F273A74DD0BED /* BMKCycleNaviRouteNodeInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCycleNaviRouteNodeInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKCycleNaviRouteNodeInfo.h; sourceTree = "<group>"; };
+		0DB0C87CF526A34A91BAC1FD607E835D /* BMKPrismOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPrismOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPrismOverlayView.h; sourceTree = "<group>"; };
+		14F9394E2F4F28EC97B65568FD45EFA1 /* BMKWalkCycleRouteResult.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleRouteResult.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleRouteResult.h; sourceTree = "<group>"; };
+		15AA125CEE2CA89A1782C1ACA9F50CD3 /* BNaviLanesIconModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNaviLanesIconModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNaviLanesIconModel.h; sourceTree = "<group>"; };
+		15FE6803F8B4B10BF52DEEAD6C992DD2 /* BNLocationManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNLocationManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNLocationManagerProtocol.h; sourceTree = "<group>"; };
+		16CC875AC835A7CB68F37D804F79B121 /* BMKTileLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTileLayer.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTileLayer.h; sourceTree = "<group>"; };
+		16E1759DC386A3515A9B71B9F09A9654 /* BMKTextMarkerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextMarkerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextMarkerView.h; sourceTree = "<group>"; };
+		1776077A29E7979F95156CC43A16423E /* BNaviService.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNaviService.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNaviService.h; sourceTree = "<group>"; };
+		194AF60E3AFE278E4FDDAB87E86FBFC1 /* baiduNaviSDK.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = baiduNaviSDK.bundle; path = IOSBaiduMapLib/Frameworks/NaviSDK/NaviResource/baiduNaviSDK.bundle; sourceTree = "<group>"; };
+		19E0CF1183B8AD2D93E20B7A9253DE47 /* BNSoundProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNSoundProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNSoundProtocol.h; sourceTree = "<group>"; };
 		19E447728EAD55EF6BBEAE8BC05F0AAD /* Pods-IOSBaiduMapLib_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-IOSBaiduMapLib_Example-acknowledgements.plist"; sourceTree = "<group>"; };
-		1A25D44461BFA94DA2B3EE7814661D47 /* BMKGeodesicLine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGeodesicLine.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGeodesicLine.h; sourceTree = "<group>"; };
+		1B60C983CB5E15CB68FC2D1633546CE8 /* BNRoutePreviewManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNRoutePreviewManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNRoutePreviewManagerProtocol.h; sourceTree = "<group>"; };
+		1C9301D1D12A5E0AE926C3FD8D31524E /* BNStrategyManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNStrategyManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNStrategyManagerProtocol.h; sourceTree = "<group>"; };
+		1D0EF32857F43B50FD9A16E664D64BE4 /* BMKTileLayerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTileLayerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTileLayerView.h; sourceTree = "<group>"; };
+		1D42FBAD4281A67870360AC261A49122 /* BNDigitDogManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNDigitDogManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNDigitDogManagerProtocol.h; sourceTree = "<group>"; };
+		1E375B306831B1997E9A7643B6F2415C /* BMKPointAnnotation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPointAnnotation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPointAnnotation.h; sourceTree = "<group>"; };
+		1E79672142F73D79B07A66EF91D1730B /* BNaviFinishPageModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNaviFinishPageModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNaviFinishPageModel.h; sourceTree = "<group>"; };
+		1EAA3D4DCC920E4613A713EE49EE85B7 /* BMKIconMarkerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKIconMarkerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKIconMarkerView.h; sourceTree = "<group>"; };
 		1EF4484DCFD4681B644F1D9D90267A9D /* Pods-IOSBaiduMapLib_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-IOSBaiduMapLib_Example"; path = Pods_IOSBaiduMapLib_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		209A27C34D9059A718AD1D8559B9485F /* BMKWalkCycleNavigationData.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNavigationData.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNavigationData.h; sourceTree = "<group>"; };
-		214022E17C2A696731787968A2DEDAE5 /* BMK3DModelOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DModelOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DModelOverlay.h; sourceTree = "<group>"; };
-		21A766129E93B99B9B4CC2418D2AC929 /* BMK3DTraceOverlayOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DTraceOverlayOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DTraceOverlayOption.h; sourceTree = "<group>"; };
-		2927C9CF911048EE0C053B25A1D42E8C /* BMKPolylineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPolylineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPolylineView.h; sourceTree = "<group>"; };
-		29CC0F3D32B0A336A529AD09EBE90F39 /* BMKPolygonView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPolygonView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPolygonView.h; sourceTree = "<group>"; };
-		2A8AA5EC7CFF37C6F57BFE8ACBA638E3 /* BMKCommonDef.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCommonDef.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKCommonDef.h; sourceTree = "<group>"; };
-		2C6E833E300BACCC0161788FB6D7D0BB /* IOSBaiduMapLib.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = IOSBaiduMapLib.release.xcconfig; sourceTree = "<group>"; };
+		1F190822223EE7778A656B4B3B5687D8 /* BMKLocationKit.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = BMKLocationKit.xcframework; path = IOSBaiduMapLib/Frameworks/BMKLocationKit.xcframework; sourceTree = "<group>"; };
+		1FE1113D47EEEE25C67D1F0F842AF9CB /* BMKOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOverlayView.h; sourceTree = "<group>"; };
+		212B7A6091AA36E0858CB7338D4C7503 /* BNRoutePlanManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNRoutePlanManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNRoutePlanManagerProtocol.h; sourceTree = "<group>"; };
+		2141FD0173981A1D817BD9F21214FB0B /* BMKWalkCycleNaviSettingManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNaviSettingManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNaviSettingManager.h; sourceTree = "<group>"; };
+		21441E07376EBE56195BCC4CC906519F /* BMKImageUIView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKImageUIView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKImageUIView.h; sourceTree = "<group>"; };
+		2203C2B2BEACECAE8493C38BD19D0BE0 /* BMKOfflineMap.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOfflineMap.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOfflineMap.h; sourceTree = "<group>"; };
+		2248A558776C8D14A16D366B35C23A8E /* BMKGeodesicLine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGeodesicLine.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGeodesicLine.h; sourceTree = "<group>"; };
+		2265501F75B3EC4BEA93B6356DBE8FA4 /* BNRouteYellowTipsDataModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNRouteYellowTipsDataModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNRouteYellowTipsDataModel.h; sourceTree = "<group>"; };
+		253560364176204E7DDD70B1A68A7691 /* BMKPinAnnotationView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPinAnnotationView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPinAnnotationView.h; sourceTree = "<group>"; };
+		254EEC75D94EB3CCECE5E2FE7288BFB2 /* BNaviIndoorLocationProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNaviIndoorLocationProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNaviIndoorLocationProtocol.h; sourceTree = "<group>"; };
+		2B4D629F917C9E256C5A40FC6D6CB80F /* BNSearchPoiManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNSearchPoiManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNSearchPoiManagerProtocol.h; sourceTree = "<group>"; };
+		2B4F1AABA1B2308D372A1C2C42AEC4C7 /* BNNaviSettingDef.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNNaviSettingDef.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNNaviSettingDef.h; sourceTree = "<group>"; };
+		2C45EA51DFC65B5199AC729E231815A6 /* IOSBaiduMapLib.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = IOSBaiduMapLib.debug.xcconfig; sourceTree = "<group>"; };
 		2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		2CD6A7EE3DD39A7271ED5F87A3C7D9BD /* BMKWalkCycleNavigationDelegates.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNavigationDelegates.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNavigationDelegates.h; sourceTree = "<group>"; };
+		2D03775B64EEBE024966A2929E200B81 /* BNBackgroundNavigationViewManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNBackgroundNavigationViewManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNBackgroundNavigationViewManagerProtocol.h; sourceTree = "<group>"; };
+		2F0838A1B06B495D79EF50C29AA6A038 /* BMKCustomMapStyleOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCustomMapStyleOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKCustomMapStyleOption.h; sourceTree = "<group>"; };
+		30D52EC1C1481C744D0E0563B3BDE7F1 /* BMKCircle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCircle.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKCircle.h; sourceTree = "<group>"; };
+		30FA5A03AAE6FBAB74B4A7B2CB716DB0 /* BMKMapVersion.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapVersion.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapVersion.h; sourceTree = "<group>"; };
 		31472BC6267D370C6301F92D65E7E2C9 /* Pods-IOSBaiduMapLib_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-IOSBaiduMapLib_Example.release.xcconfig"; sourceTree = "<group>"; };
-		335609509E09FE6CC74A8B8D9B3EFEF1 /* BMKLineDrawType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKLineDrawType.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKLineDrawType.h; sourceTree = "<group>"; };
-		33B59358D005BB798F7739BAEEFA491E /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
-		38EF31CB3E27C2F0B69B40A92D1776CB /* BMKPrismOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPrismOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPrismOverlay.h; sourceTree = "<group>"; };
-		3C002CE751FECCCCF28DE2D25B2AFD2A /* BMKTextMarker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextMarker.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextMarker.h; sourceTree = "<group>"; };
-		3C546B420DE3FBF457504E85AA72FA33 /* BMKMultiPointOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiPointOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiPointOverlay.h; sourceTree = "<group>"; };
-		3E89439E624DB8D64256C5E31AE8B38D /* navigation.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = navigation.bundle; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/navigation.bundle; sourceTree = "<group>"; };
-		4317FBACCD6652F1623E63C29DB52F46 /* BMKAuthorizeServiceModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKAuthorizeServiceModel.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKAuthorizeServiceModel.h; sourceTree = "<group>"; };
-		43692CD6B6FB23DE5DADABF33BEB30F0 /* BMKCycleNaviRouteNodeInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCycleNaviRouteNodeInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKCycleNaviRouteNodeInfo.h; sourceTree = "<group>"; };
-		45C6BB75B96E74F93001660F7E1754D7 /* BaiduMapAPI_Map.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BaiduMapAPI_Map.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework; sourceTree = "<group>"; };
+		31A1333B88A340147E70F10A44F2E4D2 /* BMKCycleNaviLaunchParam.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCycleNaviLaunchParam.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKCycleNaviLaunchParam.h; sourceTree = "<group>"; };
+		320628C56D69107D382D43D0A06A22F1 /* BMKMultiPolyline.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiPolyline.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiPolyline.h; sourceTree = "<group>"; };
+		327CD2ADFB5988FFD1F5C7A3EA2B5C63 /* BMKDrawableResource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKDrawableResource.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKDrawableResource.h; sourceTree = "<group>"; };
+		341ECE4B86A113F6703C2BADB999A7EB /* BMKLineDrawType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKLineDrawType.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKLineDrawType.h; sourceTree = "<group>"; };
+		35F10A7D52252754B3BEDA5B189DC5D4 /* BMKWalkNaviLaunchParam.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNaviLaunchParam.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNaviLaunchParam.h; sourceTree = "<group>"; };
+		390DE40E3F9C1712BD2FF6A367CE5BC1 /* BMKMapManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKMapManager.h; sourceTree = "<group>"; };
+		3949D01B6620379819ABB5251C973F36 /* BNDriveRouteProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNDriveRouteProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNDriveRouteProtocol.h; sourceTree = "<group>"; };
+		399CB15A6475D3165AD70AC8653123D0 /* BMKMapTouch.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapTouch.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapTouch.h; sourceTree = "<group>"; };
+		39B6918378283B35E81B346DBA1A6B72 /* BMKBaseUIView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseUIView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBaseUIView.h; sourceTree = "<group>"; };
+		3AB0F4CC089E52AA8DBC50B5F675FFA3 /* BMKPolygonView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPolygonView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPolygonView.h; sourceTree = "<group>"; };
+		3BFECFBB22C14F1534D42A78A2FE4966 /* BNLightNaviManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNLightNaviManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNLightNaviManagerProtocol.h; sourceTree = "<group>"; };
+		3C4205759076C8FB827A8F1E59C470F9 /* BMKMapAnimation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapAnimation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapAnimation.h; sourceTree = "<group>"; };
+		3CE636969C3596E62258B92E0131A2DA /* BMKGradientLineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGradientLineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGradientLineView.h; sourceTree = "<group>"; };
+		3F780901E4336CA6DF2A0AF89891F90A /* BMKIconMarker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKIconMarker.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKIconMarker.h; sourceTree = "<group>"; };
+		40178807BD40A605EDCB204E6838A658 /* BNNaviProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNNaviProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNNaviProtocol.h; sourceTree = "<group>"; };
+		40E49AC1A70C6D0B2D37A393D5B00C91 /* BMKGeometryView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGeometryView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGeometryView.h; sourceTree = "<group>"; };
+		4414FA91E3D0DCEF41D57F4164C96C4C /* BMKOverlayPathView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOverlayPathView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOverlayPathView.h; sourceTree = "<group>"; };
 		47917D8B7B7A22C7DA7100CD63987CDF /* Pods-IOSBaiduMapLib_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-IOSBaiduMapLib_Example-dummy.m"; sourceTree = "<group>"; };
-		47997879226E017FA0AB2E271206EEDD /* BMKAnnotationView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKAnnotationView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKAnnotationView.h; sourceTree = "<group>"; };
-		47F9934683C2D72B10B22018479130EC /* BMKIconMarkerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKIconMarkerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKIconMarkerView.h; sourceTree = "<group>"; };
-		4BFDEC7F147504339698047CABB87F0E /* BMKOfflineMap.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOfflineMap.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOfflineMap.h; sourceTree = "<group>"; };
-		4C29903ED3A5A25B20BC06C74AB0EB79 /* BMKGroundOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGroundOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGroundOverlayView.h; sourceTree = "<group>"; };
-		4D72AE53ED4C4EE3D2389940766B06EE /* BMKOverlayPathView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOverlayPathView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOverlayPathView.h; sourceTree = "<group>"; };
-		4F7DC0CF8390EBB80D72CABFC899064B /* BMKFlyingGestureRecognizer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKFlyingGestureRecognizer.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKFlyingGestureRecognizer.h; sourceTree = "<group>"; };
-		505FC5EAC51FE2C7EFF36A64284A932A /* BMKUserLocation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKUserLocation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKUserLocation.h; sourceTree = "<group>"; };
-		5204893E9D07BB96124C6C529C3E4CC9 /* BMKWalkCycleDefine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleDefine.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleDefine.h; sourceTree = "<group>"; };
+		4BB122689B8976CF9560E22B82330D59 /* BMKCircleView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCircleView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKCircleView.h; sourceTree = "<group>"; };
+		4CE2EB438B3638D9EC89F793F45B10EF /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		5237875E2572476155E0BC775CED5260 /* BNCommonDef.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNCommonDef.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNCommonDef.h; sourceTree = "<group>"; };
+		53CC5204F4E3B74DF2AB08E5A745D7F3 /* BMKAuthorizeServiceModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKAuthorizeServiceModel.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKAuthorizeServiceModel.h; sourceTree = "<group>"; };
+		55697A5D9A53FF19AAA5BB8D0AA601D6 /* BNNaviSettingDataManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNNaviSettingDataManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNNaviSettingDataManagerProtocol.h; sourceTree = "<group>"; };
 		562B3F4D15E764BEAB4719068A752DBD /* Pods-IOSBaiduMapLib_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-IOSBaiduMapLib_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
-		57B7D1D86DF56407C65369930BD1EF1A /* BMKArclineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKArclineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKArclineView.h; sourceTree = "<group>"; };
-		59B3831DEE40858E70DCBABDCFFDD1E2 /* BMKMapComponent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapComponent.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapComponent.h; sourceTree = "<group>"; };
-		5BC3E8476016E4771D0104087A5D1777 /* BMKDrawableResource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKDrawableResource.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKDrawableResource.h; sourceTree = "<group>"; };
-		5BF5B6BA5F9F16A578963BBC27992B43 /* BMK3DTraceOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DTraceOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DTraceOverlayView.h; sourceTree = "<group>"; };
-		5C22BB9336D4E261C059D4B66532BF59 /* BMKOverlayGLBasicView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOverlayGLBasicView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOverlayGLBasicView.h; sourceTree = "<group>"; };
-		5D0F8DE85B391CD1F81C686153C38FDB /* BMKWalkNaviComponent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNaviComponent.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNaviComponent.h; sourceTree = "<group>"; };
-		5DA5850CD15DF8BC151A12C2E76873D9 /* IOSBaiduMapLib-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "IOSBaiduMapLib-xcframeworks.sh"; sourceTree = "<group>"; };
-		5F2F43D93C274630C8C44F7B460218DA /* BMKMapGestureDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapGestureDelegate.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapGestureDelegate.h; sourceTree = "<group>"; };
-		62F3549344ADB242916BB5254489E386 /* BMKMultiColorPolylineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiColorPolylineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiColorPolylineView.h; sourceTree = "<group>"; };
-		665E6589D4628E4BFF9C6F1A086B6920 /* BMKCircleView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCircleView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKCircleView.h; sourceTree = "<group>"; };
-		68521407C4A99F7ABC9D7172ACC2F95C /* BMKMapTouch.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapTouch.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapTouch.h; sourceTree = "<group>"; };
-		6964C3D7483168ED623EBDB6CDFFF860 /* BMKHeatMap.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKHeatMap.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKHeatMap.h; sourceTree = "<group>"; };
-		6A0A6BD81F41F3E8EDA2718FA7F95120 /* BMKGradientCircleView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGradientCircleView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGradientCircleView.h; sourceTree = "<group>"; };
-		6A81FA04554AB7C7070CB326D446EC56 /* BMKMapAnimation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapAnimation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapAnimation.h; sourceTree = "<group>"; };
-		6CBE47F2FF203BC6DA5D6900E9CF470D /* BMKCycleNavigationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCycleNavigationManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKCycleNavigationManager.h; sourceTree = "<group>"; };
-		6D665919F9B13F00CB2A27416004E1F8 /* BMKActionPaopaoView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKActionPaopaoView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKActionPaopaoView.h; sourceTree = "<group>"; };
-		6E11EFF134F0AF7BEF03A69B48F57CA6 /* IOSBaiduMapLib.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = IOSBaiduMapLib.debug.xcconfig; sourceTree = "<group>"; };
-		6FAF72166C470C9B5961ABA848687680 /* BMKMapView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapView.h; sourceTree = "<group>"; };
-		7085CB3A118AC1A299618E096EB25A37 /* BMKBaseComponent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseComponent.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKBaseComponent.h; sourceTree = "<group>"; };
-		75A67DADDDA7EC58D50843388A373D7B /* BMKGroupUIView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGroupUIView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGroupUIView.h; sourceTree = "<group>"; };
-		77C9414B055BA46BBB1A96C4EABD4DA8 /* BMKIconMarker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKIconMarker.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKIconMarker.h; sourceTree = "<group>"; };
-		7937F32B557271228E26D97AB7D8984A /* BMK3DModelOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DModelOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DModelOverlayView.h; sourceTree = "<group>"; };
-		7B715E40E0AFEDD01A254CBF38021469 /* BMKWalkCycleVersion.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleVersion.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleVersion.h; sourceTree = "<group>"; };
+		5647882996BC4B0855D8CCA84C47E858 /* opencv2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = opencv2.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/opencv/opencv2.framework; sourceTree = "<group>"; };
+		56C490B429890453FB94E103469A25B3 /* BMKMultiTexturePolylineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiTexturePolylineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiTexturePolylineView.h; sourceTree = "<group>"; };
+		573C9E09D42D5EAC6BA12611F7C5B011 /* BMKText.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKText.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKText.h; sourceTree = "<group>"; };
+		59234D15813BF9C07A96B2E90BB63E7B /* BNKMapViewDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNKMapViewDelegate.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNKMapViewDelegate.h; sourceTree = "<group>"; };
+		5B898D28A62A86E5223621897100F209 /* BMKBackgroundRoadNetView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBackgroundRoadNetView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBackgroundRoadNetView.h; sourceTree = "<group>"; };
+		621771B2DBDE31F8C606BDFEF88DBC6F /* BMKMapStatus.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapStatus.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapStatus.h; sourceTree = "<group>"; };
+		62713A1CF6B49C5E50BE32D08B066F14 /* BaiduMapAPI_Map.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BaiduMapAPI_Map.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework; sourceTree = "<group>"; };
+		649B495226390944D7F7A0CBA378C923 /* BMKGradient.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGradient.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGradient.h; sourceTree = "<group>"; };
+		6648583B0AE0EC9089B6545929A135A3 /* BMK3DModelOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DModelOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DModelOverlayView.h; sourceTree = "<group>"; };
+		66E55B4F3F69AA0903B9F23C8E7E1FEA /* BMKOverlayGLBasicView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOverlayGLBasicView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOverlayGLBasicView.h; sourceTree = "<group>"; };
+		687B374D07E2DCCB1E3C4ADF25D45346 /* BMKTextPathMarker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextPathMarker.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextPathMarker.h; sourceTree = "<group>"; };
+		6920BCFCDCCA689F3BC208E1E46311FD /* BMKCommonInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCommonInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKCommonInfo.h; sourceTree = "<group>"; };
+		6A9BEB366CA1C031FAAEF09ADB249DCE /* BNGuideViewModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNGuideViewModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNGuideViewModel.h; sourceTree = "<group>"; };
+		6B726B1DE9EB26E3A2853D7582545120 /* BaiduMapAPI_Base.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BaiduMapAPI_Base.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework; sourceTree = "<group>"; };
+		6C9B7062C1F839F1737623C5F258EBCC /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		766B249B3B0F3C406417D7BCF91EEE23 /* Masonry.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Masonry.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/Masonry.framework; sourceTree = "<group>"; };
+		7A4C019B9CFE400E133C6DFE5E343BB2 /* BNKMainMapView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNKMainMapView.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNKMainMapView.h; sourceTree = "<group>"; };
 		7B72A23D3C2933EC041B29344273FCAE /* Pods-IOSBaiduMapLib_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-IOSBaiduMapLib_Example.modulemap"; sourceTree = "<group>"; };
-		7D1FA85097629A42A3D3972D488EE2BB /* BMKImageUIView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKImageUIView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKImageUIView.h; sourceTree = "<group>"; };
-		7E7C019D8CDA0BDED7FFD39F98C53C07 /* BMKParticleEffectOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKParticleEffectOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKParticleEffectOption.h; sourceTree = "<group>"; };
+		7BCA68BF3B68A628AE97903F7C7558CB /* BMKTypes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTypes.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKTypes.h; sourceTree = "<group>"; };
+		7D389BCE5903D2351F108172E045631F /* BMKParticleEffectOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKParticleEffectOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKParticleEffectOption.h; sourceTree = "<group>"; };
+		7EC213F878FD2FD21BD9AEDC03570742 /* BaiduMapAPI_WalkNavi.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BaiduMapAPI_WalkNavi.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework; sourceTree = "<group>"; };
 		7F0F6CBAECDAD2702FBB0CC7429F9D6F /* Pods-IOSBaiduMapLib_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-IOSBaiduMapLib_Example.debug.xcconfig"; sourceTree = "<group>"; };
-		80708E6AFC3779A083F3954AC1468790 /* BMKMapStatus.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapStatus.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapStatus.h; sourceTree = "<group>"; };
-		8124BCC836C4BA2AA781EF6408988BD0 /* BMKWalkCycleNavigationOptions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNavigationOptions.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNavigationOptions.h; sourceTree = "<group>"; };
-		82C93620D7930DE0B6A04AB906051FA3 /* BMKTextStyle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextStyle.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextStyle.h; sourceTree = "<group>"; };
-		8487DD42AFA2B3EEEE05BD12E662B412 /* BMKArcline.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKArcline.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKArcline.h; sourceTree = "<group>"; };
-		84BFCB042D8C300480A0482F1984AB32 /* BMKPointAnnotation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPointAnnotation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPointAnnotation.h; sourceTree = "<group>"; };
-		8A1B05DC22F03169356FB5294507AA48 /* BaiduMapAPI_WalkNavi.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BaiduMapAPI_WalkNavi.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework; sourceTree = "<group>"; };
-		8A7E4A3E91F1413FE7E9E882AA62C50E /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		7F64635C0DF0AD7C500E8C1C9B0F341B /* BMKWalkCycleNavigationData.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNavigationData.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNavigationData.h; sourceTree = "<group>"; };
+		804215006989E41D6B155BEFDA71D2BB /* BMKMapComponent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapComponent.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapComponent.h; sourceTree = "<group>"; };
+		805549C47CDBC97DD546FE99C4EDDB70 /* BNLongJourneyManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNLongJourneyManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNLongJourneyManagerProtocol.h; sourceTree = "<group>"; };
+		815584538AC3C47964AC2E46358FC6FB /* BNMultipleMapAuthTestProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNMultipleMapAuthTestProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNMultipleMapAuthTestProtocol.h; sourceTree = "<group>"; };
+		8250BF180F135145032F1518C8F1AAC4 /* BMKLicenseAuthorizeManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKLicenseAuthorizeManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKLicenseAuthorizeManager.h; sourceTree = "<group>"; };
+		8273C7AEE87AD9982A2B846CA081F985 /* BMKHeatMap.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKHeatMap.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKHeatMap.h; sourceTree = "<group>"; };
+		8330F7FC65D5FAC78132B21DE2828D21 /* BMKCommonDef.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCommonDef.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKCommonDef.h; sourceTree = "<group>"; };
+		83F271F694D177E230A3F21828145A6B /* BMKWalkCycleTrafficLightData.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleTrafficLightData.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleTrafficLightData.h; sourceTree = "<group>"; };
+		862AE4E9C1F53BEDDB8FF073E3D9C674 /* BMKShape.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKShape.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKShape.h; sourceTree = "<group>"; };
+		873B8FA5FDD208E31C3C68ED3D95D580 /* BMKVersion.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKVersion.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKVersion.h; sourceTree = "<group>"; };
+		8783B69399944111947544799FCCC9AF /* BMKArcline.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKArcline.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKArcline.h; sourceTree = "<group>"; };
+		8992F4DEAE971A18CF03703284B1837A /* BMKBaseLog.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseLog.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKBaseLog.h; sourceTree = "<group>"; };
+		8B5FD1DB9B7A5D0A5C4D64F0B00A20DB /* BMKWalkCycleSampleGuideInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleSampleGuideInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleSampleGuideInfo.h; sourceTree = "<group>"; };
 		8C04B8882D3ED77DF410D2D2E9DE7450 /* Pods-IOSBaiduMapLib_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-IOSBaiduMapLib_Example-Info.plist"; sourceTree = "<group>"; };
-		8DD521D3E1E028939FED5F121F003CBF /* BMKLocationViewDisplayParam.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKLocationViewDisplayParam.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKLocationViewDisplayParam.h; sourceTree = "<group>"; };
-		8E424259BE7AA84F72C185FCC265EA9A /* mapapi.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = mapapi.bundle; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/mapapi.bundle; sourceTree = "<group>"; };
-		8F71D6ACB57B6518B0E275B825DBDC25 /* BMKBaseUIView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseUIView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBaseUIView.h; sourceTree = "<group>"; };
-		8F7F51401837378676A28912D3B608B6 /* BMKBackgroundRoadNetView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBackgroundRoadNetView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBackgroundRoadNetView.h; sourceTree = "<group>"; };
-		91E3EC6D1AB160BE538AA5557D6D618B /* BMKPolyline.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPolyline.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPolyline.h; sourceTree = "<group>"; };
-		92E129B7EA50FD518F388A4B74AACDFA /* BMKWalkCycleNavigationDisplayOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNavigationDisplayOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNavigationDisplayOption.h; sourceTree = "<group>"; };
-		9720906166B0C93DD35169DF31A007F6 /* BMKPinAnnotationView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPinAnnotationView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPinAnnotationView.h; sourceTree = "<group>"; };
-		9864C55212496FC1C79F1E29A526A323 /* IOSBaiduMapLib.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = IOSBaiduMapLib.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		9A50E3AE1833DD52E65CE8EB7812EDCD /* BaiduMapAPI_Base.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BaiduMapAPI_Base.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework; sourceTree = "<group>"; };
+		8C06421BDCFC7B366DA6ED88D17E980A /* BNMapOverlayProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNMapOverlayProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNMapOverlayProtocol.h; sourceTree = "<group>"; };
+		8EB4581979AB13F1B56AE4F970AC66E5 /* BMKBackgroundMapView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBackgroundMapView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBackgroundMapView.h; sourceTree = "<group>"; };
+		9736DF84B2258068F9E03108E49EC9D0 /* BNaviExpandGuideModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNaviExpandGuideModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNaviExpandGuideModel.h; sourceTree = "<group>"; };
+		97F95284795E49207FC3B0B0DB572C56 /* BMTruckInfoModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMTruckInfoModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BMTruckInfoModel.h; sourceTree = "<group>"; };
+		98AB35B9BC29BA9E4A767885D286ED7A /* BMKTextStyle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextStyle.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextStyle.h; sourceTree = "<group>"; };
+		9956C73EB630CADF80B3C38FDFF71F65 /* BMKGroundOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGroundOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGroundOverlayView.h; sourceTree = "<group>"; };
+		9A5FB64F8D27349704D3ABC5020B298E /* BNNaviMessageInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNNaviMessageInfo.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNNaviMessageInfo.h; sourceTree = "<group>"; };
+		9A95E7D9D98AE8C63B63318711FBDC81 /* libzstd.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = libzstd.a; path = IOSBaiduMapLib/Frameworks/MapSDK/thirdlibs/libzstd.a; sourceTree = "<group>"; };
+		9AF429A75253D46B6077810AFD66E778 /* IOSBaiduMapLib.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = IOSBaiduMapLib.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9B6C9572567FD8E98E28477C6810C0D0 /* BMKMultiColorPolylineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiColorPolylineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiColorPolylineView.h; sourceTree = "<group>"; };
+		9D0EB6D5EF54E1C6170FD47B23079C27 /* BMKGeneralDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGeneralDelegate.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKGeneralDelegate.h; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		9EEC7F373CFDF5C38B7449D592435ABE /* baiduNaviSDK.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = baiduNaviSDK.bundle; path = IOSBaiduMapLib/Frameworks/NaviSDK/NaviResource/baiduNaviSDK.bundle; sourceTree = "<group>"; };
-		9F728069B62D271AEFBFCA14CA894255 /* BMKMapVersion.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapVersion.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapVersion.h; sourceTree = "<group>"; };
-		A325446B0AE376459CB7E6E7F86ED773 /* BMKBackgroundNavigationView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBackgroundNavigationView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBackgroundNavigationView.h; sourceTree = "<group>"; };
-		A558A8E9012F5DC075F2152B1862A25D /* BMKTextView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextView.h; sourceTree = "<group>"; };
-		A667EA0D7C84E84B13D7B99495AAEDE0 /* BMKShape.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKShape.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKShape.h; sourceTree = "<group>"; };
-		AA1CD5E771C9809249B42662DB4BC93F /* BMKCircle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCircle.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKCircle.h; sourceTree = "<group>"; };
-		AA70DBB711F98205CB05246438CD0E57 /* BMKBaseLog.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseLog.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKBaseLog.h; sourceTree = "<group>"; };
-		AC807A268693B52A6E21338E06532968 /* BMKWalkNaviRouteNodeInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNaviRouteNodeInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNaviRouteNodeInfo.h; sourceTree = "<group>"; };
-		B019357D67EC0B8C0915C73E6B69E814 /* BMKGeneralDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGeneralDelegate.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKGeneralDelegate.h; sourceTree = "<group>"; };
-		B17B588ED8ED53F77EFD23B6777D15F1 /* BMKBaseMarker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseMarker.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBaseMarker.h; sourceTree = "<group>"; };
-		B47D0E1BCBE5CE97E923329BD98AF868 /* BMKAnimation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKAnimation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKAnimation.h; sourceTree = "<group>"; };
-		B6E16853B8B9D01062B2DD9DD76D98CA /* BMKGradientLineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGradientLineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGradientLineView.h; sourceTree = "<group>"; };
-		B73C832F8A35825EC7A9759521EC3A3E /* BMKBackgroundMapView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBackgroundMapView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBackgroundMapView.h; sourceTree = "<group>"; };
-		B7412BF02F3ABBEBA6DA5393D76041F1 /* BMKTextPathMarker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextPathMarker.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextPathMarker.h; sourceTree = "<group>"; };
-		B7F34596FF49DA74EB2FA92EF0CC5168 /* BMKTraceOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTraceOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTraceOverlayView.h; sourceTree = "<group>"; };
-		B81264968A9CCFF8000667273A993120 /* BMKWalkNaviLaunchParam.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNaviLaunchParam.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNaviLaunchParam.h; sourceTree = "<group>"; };
-		B8D3D89928A5063AFAD0C6094D34A890 /* BMKMultiPolyline.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiPolyline.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiPolyline.h; sourceTree = "<group>"; };
-		BAD625E71C2435A3188E61D3DCB84378 /* BMKWalkCycleTrafficLightData.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleTrafficLightData.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleTrafficLightData.h; sourceTree = "<group>"; };
-		BD12B11551668958C212A811AE1FA8FA /* BMKWalkNavigationNPCGuider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNavigationNPCGuider.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNavigationNPCGuider.h; sourceTree = "<group>"; };
-		C32A77BAF07E3E15BB77B0E11D346035 /* BMKRichView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKRichView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKRichView.h; sourceTree = "<group>"; };
-		C5468BD871DAEFB2F96B37623E341F06 /* BMKWalkCycleNaviSettingManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNaviSettingManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNaviSettingManager.h; sourceTree = "<group>"; };
-		C589B11125437CC57325B6D72B833AA9 /* BMKWalkCycleNavigationDelegates.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNavigationDelegates.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNavigationDelegates.h; sourceTree = "<group>"; };
-		C6791CD6F112FF197C913CB5070EED48 /* BMKOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOverlayView.h; sourceTree = "<group>"; };
-		C71B51D2A66524AE2957F4C9579B06CD /* Masonry.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Masonry.framework; path = IOSBaiduMapLib/Frameworks/MapSDK/Masonry.framework; sourceTree = "<group>"; };
-		CB785C05D61997C6F1EA309B1243D833 /* BMKBaseMarkerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseMarkerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBaseMarkerView.h; sourceTree = "<group>"; };
-		CC4BE61473B071E9665390011BE36890 /* BMKAnnotation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKAnnotation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKAnnotation.h; sourceTree = "<group>"; };
-		CEB90A87B1D8277F4FCC28E91588D21C /* BMKGradient.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGradient.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGradient.h; sourceTree = "<group>"; };
-		D0B4A02B62ADE755AFF93BF87D92112D /* BMKWalkCycleSampleGuideInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleSampleGuideInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleSampleGuideInfo.h; sourceTree = "<group>"; };
-		D23909F9FDBA6F04A5EFF3484A5D17DB /* BMKPolygon.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPolygon.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPolygon.h; sourceTree = "<group>"; };
-		D55670EB14EE9B09792F0877B6A22096 /* BMKMapManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKMapManager.h; sourceTree = "<group>"; };
-		D5E931F32DBBBB152E9E9EEB06E4E767 /* BMKInterpolator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKInterpolator.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKInterpolator.h; sourceTree = "<group>"; };
-		D68BAD3B4ED8442A7481D38D5949A8B8 /* BMKPrismOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPrismOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPrismOverlayView.h; sourceTree = "<group>"; };
-		D6B4AC752A915F828392297F86ADDBDC /* BMKMultiTexturePolylineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiTexturePolylineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiTexturePolylineView.h; sourceTree = "<group>"; };
-		D7191D7D5034919B9C773ED136718053 /* BMKGroundOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGroundOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGroundOverlay.h; sourceTree = "<group>"; };
-		D874403122E95D7572A944A1EC7E15C4 /* BMKTraceOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTraceOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTraceOverlay.h; sourceTree = "<group>"; };
-		DA5D7C1F9CE9225F04E5C8CB05CA17F3 /* BMKTileLayerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTileLayerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTileLayerView.h; sourceTree = "<group>"; };
-		DAB88953455F1EBF258B4298152BED1E /* BMKGeodesicLineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGeodesicLineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGeodesicLineView.h; sourceTree = "<group>"; };
-		DBAB27F3F7A3AD6E27953D514E677FAA /* BMKTypes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTypes.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKTypes.h; sourceTree = "<group>"; };
+		9E5232795F2CAD866C9DCE5E44F1788A /* BMKMapGestureDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapGestureDelegate.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapGestureDelegate.h; sourceTree = "<group>"; };
+		A206EF12E7F1FA2F0F09B579AFBD805A /* BMKWalkNavigationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNavigationManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNavigationManager.h; sourceTree = "<group>"; };
+		A430B48F8DBD709D93305C580A33F01F /* BMKWalkCycleNavigationOptions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNavigationOptions.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNavigationOptions.h; sourceTree = "<group>"; };
+		A501ACC9E261ADCA6AB948E5F505CDA4 /* BMKCycleNavigationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCycleNavigationManager.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKCycleNavigationManager.h; sourceTree = "<group>"; };
+		A56F54AEE0096F56067779B026FD8E28 /* BMKLocationViewDisplayParam.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKLocationViewDisplayParam.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKLocationViewDisplayParam.h; sourceTree = "<group>"; };
+		A7F94A98001DC8A6FE6EA4E7015386C7 /* BMK3DTraceOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DTraceOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DTraceOverlayView.h; sourceTree = "<group>"; };
+		AABA8512E1C4F0A01318A7BC41BBF767 /* BMKOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOverlay.h; sourceTree = "<group>"; };
+		AAF80A37BA58FA95A826EE6EEF7FFB31 /* BNaviModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNaviModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNaviModel.h; sourceTree = "<group>"; };
+		AB860D00D6A3246C5B55731CE1300112 /* BMKUserLocation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKUserLocation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKUserLocation.h; sourceTree = "<group>"; };
+		AE6E116D08F095201EF26EF7F5A77B59 /* BMKBackgroundNavigationView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBackgroundNavigationView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBackgroundNavigationView.h; sourceTree = "<group>"; };
+		B73DBA14F7D253521FEC506828F38004 /* BMKGradientCircleView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGradientCircleView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGradientCircleView.h; sourceTree = "<group>"; };
+		BB3A3AEBE4AEDC586F5C2A02F465B037 /* BMKWalkNaviRouteNodeInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNaviRouteNodeInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNaviRouteNodeInfo.h; sourceTree = "<group>"; };
+		BCC0DF5D3660168458A7374BB8F58BF5 /* BMKArclineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKArclineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKArclineView.h; sourceTree = "<group>"; };
+		BD3EC5081A23998378280AA18F8A69CC /* BMKRichView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKRichView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKRichView.h; sourceTree = "<group>"; };
+		BDB4029BF412FBBE1B559B69366C6A12 /* BNNaviCoreLogicManagerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNNaviCoreLogicManagerProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNNaviCoreLogicManagerProtocol.h; sourceTree = "<group>"; };
+		BE20CFD7D9398B712945BB14427CA342 /* BNDriverYellowTipsProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNDriverYellowTipsProtocol.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNDriverYellowTipsProtocol.h; sourceTree = "<group>"; };
+		BF421F31C2F69DF71B4575BDD120685F /* BMKMultiPointOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiPointOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiPointOverlay.h; sourceTree = "<group>"; };
+		C16B2F7193DF698D9E917796F9EA52D7 /* BMKGradientLine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGradientLine.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGradientLine.h; sourceTree = "<group>"; };
+		C29B85B7A4F48D636BAD33853F48659E /* BMKMultiPoint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiPoint.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiPoint.h; sourceTree = "<group>"; };
+		C9106D4B4E71A0C2B75EB094370C9842 /* BNRoutePlanModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNRoutePlanModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNRoutePlanModel.h; sourceTree = "<group>"; };
+		CACF7E2A37B907735E983F81A610014A /* BMK3DTraceOverlayOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DTraceOverlayOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DTraceOverlayOption.h; sourceTree = "<group>"; };
+		CBFE8639CD40AF4D317EAFD9647C63F8 /* BMKGeodesicLineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGeodesicLineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGeodesicLineView.h; sourceTree = "<group>"; };
+		CC6186156904C444F7E5B2D6C8A438C1 /* BMKWalkCycleDefine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleDefine.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleDefine.h; sourceTree = "<group>"; };
+		CCA1462EE09F0EC95BBFE45957201A7B /* BMKPolylineView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPolylineView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPolylineView.h; sourceTree = "<group>"; };
+		CD1E9832394C88A7EF5028906FF5AAD5 /* BMKTraceOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTraceOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTraceOverlayView.h; sourceTree = "<group>"; };
+		CE977B3D6173A524C379F943F9D8B09D /* BMKWalkCycleVersion.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleVersion.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleVersion.h; sourceTree = "<group>"; };
+		D158F5FA157E32988F4395D8866A666A /* BMKTextPathMarkerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextPathMarkerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextPathMarkerView.h; sourceTree = "<group>"; };
+		D27FFAB79A63B6C1CDC3176084D5F9EB /* BMKMultiPointOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiPointOverlayView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMultiPointOverlayView.h; sourceTree = "<group>"; };
+		D716411D128B468C6EAA20AB745C17EA /* BMK3DModelOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DModelOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DModelOverlay.h; sourceTree = "<group>"; };
+		D80A3C686B0909F9E8D02757707A80DE /* BMKPolygon.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPolygon.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPolygon.h; sourceTree = "<group>"; };
+		DA51AF59A31AC4ACEECF1FDE84C94680 /* BMKWalkCycleNavigationDisplayOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleNavigationDisplayOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleNavigationDisplayOption.h; sourceTree = "<group>"; };
+		DAB4BFDD078D4B0A75C1D78EC0B7E57A /* BMKBaseMarkerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseMarkerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBaseMarkerView.h; sourceTree = "<group>"; };
 		DBD3C555809A5F7A1F4C6531A45DCB4E /* Pods-IOSBaiduMapLib_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-IOSBaiduMapLib_Example-umbrella.h"; sourceTree = "<group>"; };
-		DD1F9A3AAFE3D296C6D77D841617A811 /* BMKTileLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTileLayer.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTileLayer.h; sourceTree = "<group>"; };
+		DCEB82F5C0438A1C28714DBDB27DA7A9 /* BNCustomYellowTips.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNCustomYellowTips.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNCustomYellowTips.h; sourceTree = "<group>"; };
+		DD4E3C8575A8161F219C4D67DFE61C5B /* BMKAnimation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKAnimation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKAnimation.h; sourceTree = "<group>"; };
+		DEF50B9F92A7740239C2F2A917F43379 /* BMKBaseComponent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseComponent.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKBaseComponent.h; sourceTree = "<group>"; };
+		DEFF9BCCF1DD9818B7AD78F8167528C4 /* BNMotorInfoModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNMotorInfoModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNMotorInfoModel.h; sourceTree = "<group>"; };
+		E1AB1B0A223884E3CF705D4F03D4DB4A /* BMKInterpolator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKInterpolator.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKInterpolator.h; sourceTree = "<group>"; };
+		E2C1F1626FE1FF4E6786FC5DA1BB7C4A /* mapapi.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = mapapi.bundle; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/mapapi.bundle; sourceTree = "<group>"; };
+		E47B2835C999E2D6CAA1101A03DF2BE1 /* BNLightRoutesModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNLightRoutesModel.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNLightRoutesModel.h; sourceTree = "<group>"; };
 		E48C3AAF4C309BB9F89BEB1CFE286B5F /* Pods-IOSBaiduMapLib_Example-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-IOSBaiduMapLib_Example-resources.sh"; sourceTree = "<group>"; };
-		E4F149FF0E9FE2FD3B88ECDA6A36CDD2 /* BMKOfflineMapType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKOfflineMapType.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKOfflineMapType.h; sourceTree = "<group>"; };
-		E5EB17012772632507F21F9326DFB2AC /* libzstd.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = libzstd.a; path = IOSBaiduMapLib/Frameworks/MapSDK/thirdlibs/libzstd.a; sourceTree = "<group>"; };
-		E83549A8DC26149A9F49200B17FFD506 /* BMKWalkCycleRouteResult.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkCycleRouteResult.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkCycleRouteResult.h; sourceTree = "<group>"; };
-		E9A7CBCEEF674F65CC5538A5DA192188 /* BMKVersion.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKVersion.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKVersion.h; sourceTree = "<group>"; };
-		EB4349127C44AB0E3AF9DA9734F03DF3 /* BMKGradientLine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGradientLine.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGradientLine.h; sourceTree = "<group>"; };
-		ED2A8C6CFC3CF677CDAB33C4F076290D /* BMKCustomMapStyleOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCustomMapStyleOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKCustomMapStyleOption.h; sourceTree = "<group>"; };
-		EF4C7BFBE4F142C2ECC878316EA704BF /* BMKRichUIOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKRichUIOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKRichUIOption.h; sourceTree = "<group>"; };
-		F346F4E439DB49E308609850D2D401A5 /* BMK3DTraceOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DTraceOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DTraceOverlay.h; sourceTree = "<group>"; };
-		F60B2BBD316A40895B9F1997EEA0B756 /* BMKLocationKit.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = BMKLocationKit.xcframework; path = IOSBaiduMapLib/Frameworks/BMKLocationKit.xcframework; sourceTree = "<group>"; };
-		FB3F0AE1D5D8D4BFE7E7E37DF16D7E93 /* BMKTextMarkerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextMarkerView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextMarkerView.h; sourceTree = "<group>"; };
-		FF1D65E9F2FEEC30E55F2FA30ACA3E41 /* BMKCommonInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKCommonInfo.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Base.framework/Headers/BMKCommonInfo.h; sourceTree = "<group>"; };
+		E4A002B691ADD4D1B0333683DE333B87 /* BMKAnnotation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKAnnotation.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKAnnotation.h; sourceTree = "<group>"; };
+		E5F717D9C61AD197A09C77CB1F551BA6 /* BMKBaseMarker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKBaseMarker.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKBaseMarker.h; sourceTree = "<group>"; };
+		E60372DF199B698256399CAF549ECB80 /* navigation.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = navigation.bundle; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/navigation.bundle; sourceTree = "<group>"; };
+		E7BE8B5EB8277C3E597425FBD0334AB8 /* BaiduNaviSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BaiduNaviSDK.framework; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework; sourceTree = "<group>"; };
+		E867A1760D3464094AFDAEC912AFDF0C /* BMKAnnotationView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKAnnotationView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKAnnotationView.h; sourceTree = "<group>"; };
+		E87CB74795AADECC5FCB658DCD278C63 /* BMKTextView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTextView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTextView.h; sourceTree = "<group>"; };
+		EB93030E72FFCF41B5EEE8231B289934 /* BMKMultiNaviView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMultiNaviView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKMultiNaviView.h; sourceTree = "<group>"; };
+		EB9AE05D8F70D46F6CC938A3D4B55AB4 /* BMKFlyingGestureRecognizer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKFlyingGestureRecognizer.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKFlyingGestureRecognizer.h; sourceTree = "<group>"; };
+		EBA5A319AA8DC00EFF7E9EC2D3E94D03 /* BNUtility.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNUtility.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNUtility.h; sourceTree = "<group>"; };
+		EBF156F6F9C3A2CF9A6A395057D93880 /* BMKTraceOverlayOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTraceOverlayOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTraceOverlayOption.h; sourceTree = "<group>"; };
+		ED0E0FBA028A696C8F89A252A721963D /* BMKLabelUIView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKLabelUIView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKLabelUIView.h; sourceTree = "<group>"; };
+		EEF4C6B42E642601C038317A258FEDAD /* BMKTraceOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKTraceOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKTraceOverlay.h; sourceTree = "<group>"; };
+		F0782E8CE2C17C2E063DF88ED61C0AF8 /* IOSBaiduMapLib.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = IOSBaiduMapLib.release.xcconfig; sourceTree = "<group>"; };
+		F134A8B51F008AB3ADD7FB59E993F49A /* BMKPrismOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPrismOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPrismOverlay.h; sourceTree = "<group>"; };
+		F17704B46E5EB1E0CE3CE21F6E449DDE /* BMKWalkNavigationNPCGuider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNavigationNPCGuider.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNavigationNPCGuider.h; sourceTree = "<group>"; };
+		F38CD995508A5250442717857B85DEE7 /* BMKWalkNavigationNPCOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKWalkNavigationNPCOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_WalkNavi.framework/Headers/BMKWalkNavigationNPCOption.h; sourceTree = "<group>"; };
+		F62B4C2CB958BE21DA00266930004AC2 /* BMKMapView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKMapView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKMapView.h; sourceTree = "<group>"; };
+		F745386DAED166639831052F5AF6E1B7 /* BMKRichUIOption.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKRichUIOption.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKRichUIOption.h; sourceTree = "<group>"; };
+		F7F280C6DF9CA13FF6EFCC63620C9DFF /* BMK3DTraceOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMK3DTraceOverlay.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMK3DTraceOverlay.h; sourceTree = "<group>"; };
+		F871F07E7B94760B0D5790A33C890885 /* BMKPolyline.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKPolyline.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKPolyline.h; sourceTree = "<group>"; };
+		FC0C58B838EE55942F99FDAA42CDA6CA /* BNLocation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNLocation.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNLocation.h; sourceTree = "<group>"; };
+		FD8C1128A9A6C7A5F020C5A4F0C8AC21 /* BMKGroupUIView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BMKGroupUIView.h; path = IOSBaiduMapLib/Frameworks/MapSDK/BaiduMapAPI_Map.framework/Headers/BMKGroupUIView.h; sourceTree = "<group>"; };
+		FF5FF035301FF619DD546ABD405E607F /* BNCarRouteData.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BNCarRouteData.h; path = IOSBaiduMapLib/Frameworks/NaviSDK/BaiduNaviSDK.framework/Headers/BNCarRouteData.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -194,12 +236,122 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1489F6CD07264C9446C4E53FE2A02F1E /* Navi */ = {
+		12B3B621560122C5748CB38976B5337A /* Map */ = {
 			isa = PBXGroup;
 			children = (
-				9EEC7F373CFDF5C38B7449D592435ABE /* baiduNaviSDK.bundle */,
+				D716411D128B468C6EAA20AB745C17EA /* BMK3DModelOverlay.h */,
+				6648583B0AE0EC9089B6545929A135A3 /* BMK3DModelOverlayView.h */,
+				F7F280C6DF9CA13FF6EFCC63620C9DFF /* BMK3DTraceOverlay.h */,
+				CACF7E2A37B907735E983F81A610014A /* BMK3DTraceOverlayOption.h */,
+				A7F94A98001DC8A6FE6EA4E7015386C7 /* BMK3DTraceOverlayView.h */,
+				054CB865A30132F1FB9AB12929CB1983 /* BMKActionPaopaoView.h */,
+				DD4E3C8575A8161F219C4D67DFE61C5B /* BMKAnimation.h */,
+				E4A002B691ADD4D1B0333683DE333B87 /* BMKAnnotation.h */,
+				E867A1760D3464094AFDAEC912AFDF0C /* BMKAnnotationView.h */,
+				8783B69399944111947544799FCCC9AF /* BMKArcline.h */,
+				BCC0DF5D3660168458A7374BB8F58BF5 /* BMKArclineView.h */,
+				8EB4581979AB13F1B56AE4F970AC66E5 /* BMKBackgroundMapView.h */,
+				AE6E116D08F095201EF26EF7F5A77B59 /* BMKBackgroundNavigationView.h */,
+				5B898D28A62A86E5223621897100F209 /* BMKBackgroundRoadNetView.h */,
+				064AA5001655C506DC0384F05EC827D2 /* BMKBaseIndoorMapInfo.h */,
+				E5F717D9C61AD197A09C77CB1F551BA6 /* BMKBaseMarker.h */,
+				DAB4BFDD078D4B0A75C1D78EC0B7E57A /* BMKBaseMarkerView.h */,
+				39B6918378283B35E81B346DBA1A6B72 /* BMKBaseUIView.h */,
+				30D52EC1C1481C744D0E0563B3BDE7F1 /* BMKCircle.h */,
+				4BB122689B8976CF9560E22B82330D59 /* BMKCircleView.h */,
+				8330F7FC65D5FAC78132B21DE2828D21 /* BMKCommonDef.h */,
+				2F0838A1B06B495D79EF50C29AA6A038 /* BMKCustomMapStyleOption.h */,
+				327CD2ADFB5988FFD1F5C7A3EA2B5C63 /* BMKDrawableResource.h */,
+				EB9AE05D8F70D46F6CC938A3D4B55AB4 /* BMKFlyingGestureRecognizer.h */,
+				2248A558776C8D14A16D366B35C23A8E /* BMKGeodesicLine.h */,
+				CBFE8639CD40AF4D317EAFD9647C63F8 /* BMKGeodesicLineView.h */,
+				40E49AC1A70C6D0B2D37A393D5B00C91 /* BMKGeometryView.h */,
+				649B495226390944D7F7A0CBA378C923 /* BMKGradient.h */,
+				B73DBA14F7D253521FEC506828F38004 /* BMKGradientCircleView.h */,
+				C16B2F7193DF698D9E917796F9EA52D7 /* BMKGradientLine.h */,
+				3CE636969C3596E62258B92E0131A2DA /* BMKGradientLineView.h */,
+				09A4B58D0FEF99EE41DE444BD65D97A0 /* BMKGroundOverlay.h */,
+				9956C73EB630CADF80B3C38FDFF71F65 /* BMKGroundOverlayView.h */,
+				FD8C1128A9A6C7A5F020C5A4F0C8AC21 /* BMKGroupUIView.h */,
+				8273C7AEE87AD9982A2B846CA081F985 /* BMKHeatMap.h */,
+				0AF2627427464FD14F923E88F1E009FB /* BMKHexagonHeatMap.h */,
+				3F780901E4336CA6DF2A0AF89891F90A /* BMKIconMarker.h */,
+				1EAA3D4DCC920E4613A713EE49EE85B7 /* BMKIconMarkerView.h */,
+				21441E07376EBE56195BCC4CC906519F /* BMKImageUIView.h */,
+				E1AB1B0A223884E3CF705D4F03D4DB4A /* BMKInterpolator.h */,
+				ED0E0FBA028A696C8F89A252A721963D /* BMKLabelUIView.h */,
+				341ECE4B86A113F6703C2BADB999A7EB /* BMKLineDrawType.h */,
+				A56F54AEE0096F56067779B026FD8E28 /* BMKLocationViewDisplayParam.h */,
+				3C4205759076C8FB827A8F1E59C470F9 /* BMKMapAnimation.h */,
+				804215006989E41D6B155BEFDA71D2BB /* BMKMapComponent.h */,
+				9E5232795F2CAD866C9DCE5E44F1788A /* BMKMapGestureDelegate.h */,
+				621771B2DBDE31F8C606BDFEF88DBC6F /* BMKMapStatus.h */,
+				399CB15A6475D3165AD70AC8653123D0 /* BMKMapTouch.h */,
+				30FA5A03AAE6FBAB74B4A7B2CB716DB0 /* BMKMapVersion.h */,
+				F62B4C2CB958BE21DA00266930004AC2 /* BMKMapView.h */,
+				9B6C9572567FD8E98E28477C6810C0D0 /* BMKMultiColorPolylineView.h */,
+				C29B85B7A4F48D636BAD33853F48659E /* BMKMultiPoint.h */,
+				BF421F31C2F69DF71B4575BDD120685F /* BMKMultiPointOverlay.h */,
+				D27FFAB79A63B6C1CDC3176084D5F9EB /* BMKMultiPointOverlayView.h */,
+				320628C56D69107D382D43D0A06A22F1 /* BMKMultiPolyline.h */,
+				56C490B429890453FB94E103469A25B3 /* BMKMultiTexturePolylineView.h */,
+				2203C2B2BEACECAE8493C38BD19D0BE0 /* BMKOfflineMap.h */,
+				086FF98ECA85828662A672813487646B /* BMKOfflineMapType.h */,
+				AABA8512E1C4F0A01318A7BC41BBF767 /* BMKOverlay.h */,
+				66E55B4F3F69AA0903B9F23C8E7E1FEA /* BMKOverlayGLBasicView.h */,
+				4414FA91E3D0DCEF41D57F4164C96C4C /* BMKOverlayPathView.h */,
+				1FE1113D47EEEE25C67D1F0F842AF9CB /* BMKOverlayView.h */,
+				7D389BCE5903D2351F108172E045631F /* BMKParticleEffectOption.h */,
+				253560364176204E7DDD70B1A68A7691 /* BMKPinAnnotationView.h */,
+				1E375B306831B1997E9A7643B6F2415C /* BMKPointAnnotation.h */,
+				D80A3C686B0909F9E8D02757707A80DE /* BMKPolygon.h */,
+				3AB0F4CC089E52AA8DBC50B5F675FFA3 /* BMKPolygonView.h */,
+				F871F07E7B94760B0D5790A33C890885 /* BMKPolyline.h */,
+				CCA1462EE09F0EC95BBFE45957201A7B /* BMKPolylineView.h */,
+				F134A8B51F008AB3ADD7FB59E993F49A /* BMKPrismOverlay.h */,
+				0DB0C87CF526A34A91BAC1FD607E835D /* BMKPrismOverlayView.h */,
+				F745386DAED166639831052F5AF6E1B7 /* BMKRichUIOption.h */,
+				BD3EC5081A23998378280AA18F8A69CC /* BMKRichView.h */,
+				862AE4E9C1F53BEDDB8FF073E3D9C674 /* BMKShape.h */,
+				573C9E09D42D5EAC6BA12611F7C5B011 /* BMKText.h */,
+				05FD9003B63DB68294C972005353731C /* BMKTextMarker.h */,
+				16E1759DC386A3515A9B71B9F09A9654 /* BMKTextMarkerView.h */,
+				687B374D07E2DCCB1E3C4ADF25D45346 /* BMKTextPathMarker.h */,
+				D158F5FA157E32988F4395D8866A666A /* BMKTextPathMarkerView.h */,
+				98AB35B9BC29BA9E4A767885D286ED7A /* BMKTextStyle.h */,
+				E87CB74795AADECC5FCB658DCD278C63 /* BMKTextView.h */,
+				16CC875AC835A7CB68F37D804F79B121 /* BMKTileLayer.h */,
+				1D0EF32857F43B50FD9A16E664D64BE4 /* BMKTileLayerView.h */,
+				EEF4C6B42E642601C038317A258FEDAD /* BMKTraceOverlay.h */,
+				EBF156F6F9C3A2CF9A6A395057D93880 /* BMKTraceOverlayOption.h */,
+				CD1E9832394C88A7EF5028906FF5AAD5 /* BMKTraceOverlayView.h */,
+				E2C1F1626FE1FF4E6786FC5DA1BB7C4A /* mapapi.bundle */,
+				B9B856DD64A44917DE2C31F830EA5485 /* Frameworks */,
 			);
-			name = Navi;
+			name = Map;
+			sourceTree = "<group>";
+		};
+		133CF378F88D3CC245E3B425F2D894CC /* IOSBaiduMapLib */ = {
+			isa = PBXGroup;
+			children = (
+				E77F41FAC7A393A1E4C2B1D5B0799534 /* Base */,
+				6BA6FCF8E30AC3B7EA40C75406332F0C /* Location */,
+				12B3B621560122C5748CB38976B5337A /* Map */,
+				61EB1584730D7BE2E97DA69E213E9BF5 /* Navi */,
+				8AE5437830DD94F79F21305BA66D91FF /* Pod */,
+				AB647C7C0CBD1B374BF40478969556A6 /* Support Files */,
+				ACF485D78B281DC03E13EF38F54E1BD5 /* WalkNavi */,
+			);
+			name = IOSBaiduMapLib;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		19273C2EE89C2D5C9E8790CA83F08766 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E7BE8B5EB8277C3E597425FBD0334AB8 /* BaiduNaviSDK.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		2B7638C9410E38B256629024A2DAEC6E /* Targets Support Files */ = {
@@ -213,25 +365,9 @@
 		30E17DA6E37B2EFDBFC5F53A36E29C47 /* Development Pods */ = {
 			isa = PBXGroup;
 			children = (
-				CD07B26C722832FCC24A9D3DB63A1332 /* IOSBaiduMapLib */,
+				133CF378F88D3CC245E3B425F2D894CC /* IOSBaiduMapLib */,
 			);
 			name = "Development Pods";
-			sourceTree = "<group>";
-		};
-		55C179C459F186B2CBD77500B536AE9F /* Base */ = {
-			isa = PBXGroup;
-			children = (
-				7085CB3A118AC1A299618E096EB25A37 /* BMKBaseComponent.h */,
-				AA70DBB711F98205CB05246438CD0E57 /* BMKBaseLog.h */,
-				FF1D65E9F2FEEC30E55F2FA30ACA3E41 /* BMKCommonInfo.h */,
-				B019357D67EC0B8C0915C73E6B69E814 /* BMKGeneralDelegate.h */,
-				D55670EB14EE9B09792F0877B6A22096 /* BMKMapManager.h */,
-				DBAB27F3F7A3AD6E27953D514E677FAA /* BMKTypes.h */,
-				505FC5EAC51FE2C7EFF36A64284A932A /* BMKUserLocation.h */,
-				E9A7CBCEEF674F65CC5538A5DA192188 /* BMKVersion.h */,
-				6CBC1934AC61E6CDCB61BBC5EB42A72E /* Frameworks */,
-			);
-			name = Base;
 			sourceTree = "<group>";
 		};
 		5E7FBB2B46001E059783D9FF0A783C2C /* Products */ = {
@@ -242,21 +378,62 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		6BF13CFCCF6CA9C5CD49102333AB4CB0 /* Location */ = {
+		61EB1584730D7BE2E97DA69E213E9BF5 /* Navi */ = {
 			isa = PBXGroup;
 			children = (
-				EC67276EB95E3988919246F8D45E9ADD /* Frameworks */,
+				194AF60E3AFE278E4FDDAB87E86FBFC1 /* baiduNaviSDK.bundle */,
+				97F95284795E49207FC3B0B0DB572C56 /* BMTruckInfoModel.h */,
+				9736DF84B2258068F9E03108E49EC9D0 /* BNaviExpandGuideModel.h */,
+				1E79672142F73D79B07A66EF91D1730B /* BNaviFinishPageModel.h */,
+				254EEC75D94EB3CCECE5E2FE7288BFB2 /* BNaviIndoorLocationProtocol.h */,
+				15AA125CEE2CA89A1782C1ACA9F50CD3 /* BNaviLanesIconModel.h */,
+				AAF80A37BA58FA95A826EE6EEF7FFB31 /* BNaviModel.h */,
+				1776077A29E7979F95156CC43A16423E /* BNaviService.h */,
+				2D03775B64EEBE024966A2929E200B81 /* BNBackgroundNavigationViewManagerProtocol.h */,
+				FF5FF035301FF619DD546ABD405E607F /* BNCarRouteData.h */,
+				5237875E2572476155E0BC775CED5260 /* BNCommonDef.h */,
+				DCEB82F5C0438A1C28714DBDB27DA7A9 /* BNCustomYellowTips.h */,
+				1D42FBAD4281A67870360AC261A49122 /* BNDigitDogManagerProtocol.h */,
+				06DD9C01263A4658932E3C61EEA64F87 /* BNDriveLimitLineManagerProtocol.h */,
+				3949D01B6620379819ABB5251C973F36 /* BNDriveRouteProtocol.h */,
+				BE20CFD7D9398B712945BB14427CA342 /* BNDriverYellowTipsProtocol.h */,
+				6A9BEB366CA1C031FAAEF09ADB249DCE /* BNGuideViewModel.h */,
+				7A4C019B9CFE400E133C6DFE5E343BB2 /* BNKMainMapView.h */,
+				59234D15813BF9C07A96B2E90BB63E7B /* BNKMapViewDelegate.h */,
+				3BFECFBB22C14F1534D42A78A2FE4966 /* BNLightNaviManagerProtocol.h */,
+				E47B2835C999E2D6CAA1101A03DF2BE1 /* BNLightRoutesModel.h */,
+				FC0C58B838EE55942F99FDAA42CDA6CA /* BNLocation.h */,
+				15FE6803F8B4B10BF52DEEAD6C992DD2 /* BNLocationManagerProtocol.h */,
+				805549C47CDBC97DD546FE99C4EDDB70 /* BNLongJourneyManagerProtocol.h */,
+				8C06421BDCFC7B366DA6ED88D17E980A /* BNMapOverlayProtocol.h */,
+				DEFF9BCCF1DD9818B7AD78F8167528C4 /* BNMotorInfoModel.h */,
+				05B86785C433FA710CD4FD809A23AE5A /* BNMultiMapManagerProtocol.h */,
+				815584538AC3C47964AC2E46358FC6FB /* BNMultipleMapAuthTestProtocol.h */,
+				BDB4029BF412FBBE1B559B69366C6A12 /* BNNaviCoreLogicManagerProtocol.h */,
+				9A5FB64F8D27349704D3ABC5020B298E /* BNNaviMessageInfo.h */,
+				40178807BD40A605EDCB204E6838A658 /* BNNaviProtocol.h */,
+				55697A5D9A53FF19AAA5BB8D0AA601D6 /* BNNaviSettingDataManagerProtocol.h */,
+				2B4F1AABA1B2308D372A1C2C42AEC4C7 /* BNNaviSettingDef.h */,
+				212B7A6091AA36E0858CB7338D4C7503 /* BNRoutePlanManagerProtocol.h */,
+				C9106D4B4E71A0C2B75EB094370C9842 /* BNRoutePlanModel.h */,
+				1B60C983CB5E15CB68FC2D1633546CE8 /* BNRoutePreviewManagerProtocol.h */,
+				2265501F75B3EC4BEA93B6356DBE8FA4 /* BNRouteYellowTipsDataModel.h */,
+				2B4D629F917C9E256C5A40FC6D6CB80F /* BNSearchPoiManagerProtocol.h */,
+				19E0CF1183B8AD2D93E20B7A9253DE47 /* BNSoundProtocol.h */,
+				1C9301D1D12A5E0AE926C3FD8D31524E /* BNStrategyManagerProtocol.h */,
+				0AFA6AB1FB77248D4C15122221BCC4CF /* BNUIManagerProtocol.h */,
+				EBA5A319AA8DC00EFF7E9EC2D3E94D03 /* BNUtility.h */,
+				19273C2EE89C2D5C9E8790CA83F08766 /* Frameworks */,
 			);
-			name = Location;
+			name = Navi;
 			sourceTree = "<group>";
 		};
-		6CBC1934AC61E6CDCB61BBC5EB42A72E /* Frameworks */ = {
+		6BA6FCF8E30AC3B7EA40C75406332F0C /* Location */ = {
 			isa = PBXGroup;
 			children = (
-				9A50E3AE1833DD52E65CE8EB7812EDCD /* BaiduMapAPI_Base.framework */,
-				E5EB17012772632507F21F9326DFB2AC /* libzstd.a */,
+				A53614BC0CFD7A8AA555635D9EB6B204 /* Frameworks */,
 			);
-			name = Frameworks;
+			name = Location;
 			sourceTree = "<group>";
 		};
 		7AECBA61365544F357B06DE1C8710425 /* iOS */ = {
@@ -267,56 +444,91 @@
 			name = iOS;
 			sourceTree = "<group>";
 		};
-		93D8C39ACABDDDACF1C25CEE72FB4DC9 /* WalkNavi */ = {
+		8AE5437830DD94F79F21305BA66D91FF /* Pod */ = {
 			isa = PBXGroup;
 			children = (
-				4317FBACCD6652F1623E63C29DB52F46 /* BMKAuthorizeServiceModel.h */,
-				6CBE47F2FF203BC6DA5D6900E9CF470D /* BMKCycleNavigationManager.h */,
-				0CDE4497CD807D2BD3A20D788C11E55A /* BMKCycleNaviLaunchParam.h */,
-				43692CD6B6FB23DE5DADABF33BEB30F0 /* BMKCycleNaviRouteNodeInfo.h */,
-				0A29E8C8B21788750DBF3716A750A766 /* BMKLicenseAuthorizeManager.h */,
-				067CDBB463E5FBF5DE05AF365AC9453B /* BMKMultiNaviView.h */,
-				5204893E9D07BB96124C6C529C3E4CC9 /* BMKWalkCycleDefine.h */,
-				209A27C34D9059A718AD1D8559B9485F /* BMKWalkCycleNavigationData.h */,
-				C589B11125437CC57325B6D72B833AA9 /* BMKWalkCycleNavigationDelegates.h */,
-				92E129B7EA50FD518F388A4B74AACDFA /* BMKWalkCycleNavigationDisplayOption.h */,
-				8124BCC836C4BA2AA781EF6408988BD0 /* BMKWalkCycleNavigationOptions.h */,
-				C5468BD871DAEFB2F96B37623E341F06 /* BMKWalkCycleNaviSettingManager.h */,
-				E83549A8DC26149A9F49200B17FFD506 /* BMKWalkCycleRouteResult.h */,
-				D0B4A02B62ADE755AFF93BF87D92112D /* BMKWalkCycleSampleGuideInfo.h */,
-				BAD625E71C2435A3188E61D3DCB84378 /* BMKWalkCycleTrafficLightData.h */,
-				7B715E40E0AFEDD01A254CBF38021469 /* BMKWalkCycleVersion.h */,
-				5D0F8DE85B391CD1F81C686153C38FDB /* BMKWalkNaviComponent.h */,
-				0CA9D72193A97C5F92BFE2A323E89A9C /* BMKWalkNavigationManager.h */,
-				BD12B11551668958C212A811AE1FA8FA /* BMKWalkNavigationNPCGuider.h */,
-				16276BF5368EDE99D395207D8395E103 /* BMKWalkNavigationNPCOption.h */,
-				B81264968A9CCFF8000667273A993120 /* BMKWalkNaviLaunchParam.h */,
-				AC807A268693B52A6E21338E06532968 /* BMKWalkNaviRouteNodeInfo.h */,
-				3E89439E624DB8D64256C5E31AE8B38D /* navigation.bundle */,
-				A426850D3A0318139E4794E430233FE0 /* Frameworks */,
+				9AF429A75253D46B6077810AFD66E778 /* IOSBaiduMapLib.podspec */,
+				6C9B7062C1F839F1737623C5F258EBCC /* LICENSE */,
+				4CE2EB438B3638D9EC89F793F45B10EF /* README.md */,
 			);
-			name = WalkNavi;
+			name = Pod;
 			sourceTree = "<group>";
 		};
-		A426850D3A0318139E4794E430233FE0 /* Frameworks */ = {
+		8DDDFD50DDB9656520B8605BD51250B4 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				8A1B05DC22F03169356FB5294507AA48 /* BaiduMapAPI_WalkNavi.framework */,
-				C71B51D2A66524AE2957F4C9579B06CD /* Masonry.framework */,
-				05197719E95E0C5A014A66691059FB8D /* opencv2.framework */,
+				7EC213F878FD2FD21BD9AEDC03570742 /* BaiduMapAPI_WalkNavi.framework */,
+				766B249B3B0F3C406417D7BCF91EEE23 /* Masonry.framework */,
+				5647882996BC4B0855D8CCA84C47E858 /* opencv2.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		B2CF0AE097884B8507A0686C3EE67162 /* Support Files */ = {
+		A53614BC0CFD7A8AA555635D9EB6B204 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				5DA5850CD15DF8BC151A12C2E76873D9 /* IOSBaiduMapLib-xcframeworks.sh */,
-				6E11EFF134F0AF7BEF03A69B48F57CA6 /* IOSBaiduMapLib.debug.xcconfig */,
-				2C6E833E300BACCC0161788FB6D7D0BB /* IOSBaiduMapLib.release.xcconfig */,
+				1F190822223EE7778A656B4B3B5687D8 /* BMKLocationKit.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AB647C7C0CBD1B374BF40478969556A6 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				0B32E717FD400B48E929D2E295E6034C /* IOSBaiduMapLib-xcframeworks.sh */,
+				2C45EA51DFC65B5199AC729E231815A6 /* IOSBaiduMapLib.debug.xcconfig */,
+				F0782E8CE2C17C2E063DF88ED61C0AF8 /* IOSBaiduMapLib.release.xcconfig */,
 			);
 			name = "Support Files";
 			path = "Example/Pods/Target Support Files/IOSBaiduMapLib";
+			sourceTree = "<group>";
+		};
+		ACF485D78B281DC03E13EF38F54E1BD5 /* WalkNavi */ = {
+			isa = PBXGroup;
+			children = (
+				53CC5204F4E3B74DF2AB08E5A745D7F3 /* BMKAuthorizeServiceModel.h */,
+				A501ACC9E261ADCA6AB948E5F505CDA4 /* BMKCycleNavigationManager.h */,
+				31A1333B88A340147E70F10A44F2E4D2 /* BMKCycleNaviLaunchParam.h */,
+				0CA797507793D3A1025F273A74DD0BED /* BMKCycleNaviRouteNodeInfo.h */,
+				8250BF180F135145032F1518C8F1AAC4 /* BMKLicenseAuthorizeManager.h */,
+				EB93030E72FFCF41B5EEE8231B289934 /* BMKMultiNaviView.h */,
+				CC6186156904C444F7E5B2D6C8A438C1 /* BMKWalkCycleDefine.h */,
+				7F64635C0DF0AD7C500E8C1C9B0F341B /* BMKWalkCycleNavigationData.h */,
+				2CD6A7EE3DD39A7271ED5F87A3C7D9BD /* BMKWalkCycleNavigationDelegates.h */,
+				DA51AF59A31AC4ACEECF1FDE84C94680 /* BMKWalkCycleNavigationDisplayOption.h */,
+				A430B48F8DBD709D93305C580A33F01F /* BMKWalkCycleNavigationOptions.h */,
+				2141FD0173981A1D817BD9F21214FB0B /* BMKWalkCycleNaviSettingManager.h */,
+				14F9394E2F4F28EC97B65568FD45EFA1 /* BMKWalkCycleRouteResult.h */,
+				8B5FD1DB9B7A5D0A5C4D64F0B00A20DB /* BMKWalkCycleSampleGuideInfo.h */,
+				83F271F694D177E230A3F21828145A6B /* BMKWalkCycleTrafficLightData.h */,
+				CE977B3D6173A524C379F943F9D8B09D /* BMKWalkCycleVersion.h */,
+				0C744A0D94A41673D91368005CCEE578 /* BMKWalkNaviComponent.h */,
+				A206EF12E7F1FA2F0F09B579AFBD805A /* BMKWalkNavigationManager.h */,
+				F17704B46E5EB1E0CE3CE21F6E449DDE /* BMKWalkNavigationNPCGuider.h */,
+				F38CD995508A5250442717857B85DEE7 /* BMKWalkNavigationNPCOption.h */,
+				35F10A7D52252754B3BEDA5B189DC5D4 /* BMKWalkNaviLaunchParam.h */,
+				BB3A3AEBE4AEDC586F5C2A02F465B037 /* BMKWalkNaviRouteNodeInfo.h */,
+				E60372DF199B698256399CAF549ECB80 /* navigation.bundle */,
+				8DDDFD50DDB9656520B8605BD51250B4 /* Frameworks */,
+			);
+			name = WalkNavi;
+			sourceTree = "<group>";
+		};
+		B2113D5B547E263275A75F92152303FB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6B726B1DE9EB26E3A2853D7582545120 /* BaiduMapAPI_Base.framework */,
+				9A95E7D9D98AE8C63B63318711FBDC81 /* libzstd.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B9B856DD64A44917DE2C31F830EA5485 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				62713A1CF6B49C5E50BE32D08B066F14 /* BaiduMapAPI_Map.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		C68840D41A1C71AEE42735777676B19C /* Pods-IOSBaiduMapLib_Example */ = {
@@ -334,29 +546,6 @@
 			);
 			name = "Pods-IOSBaiduMapLib_Example";
 			path = "Target Support Files/Pods-IOSBaiduMapLib_Example";
-			sourceTree = "<group>";
-		};
-		C9F1AEDA1E4AE7E2A384E8023D6AE10B /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				45C6BB75B96E74F93001660F7E1754D7 /* BaiduMapAPI_Map.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		CD07B26C722832FCC24A9D3DB63A1332 /* IOSBaiduMapLib */ = {
-			isa = PBXGroup;
-			children = (
-				55C179C459F186B2CBD77500B536AE9F /* Base */,
-				6BF13CFCCF6CA9C5CD49102333AB4CB0 /* Location */,
-				E937821C2762B39C74C5892569A2A1DB /* Map */,
-				1489F6CD07264C9446C4E53FE2A02F1E /* Navi */,
-				EDDE04B678EBA265F04F2D6C89804724 /* Pod */,
-				B2CF0AE097884B8507A0686C3EE67162 /* Support Files */,
-				93D8C39ACABDDDACF1C25CEE72FB4DC9 /* WalkNavi */,
-			);
-			name = IOSBaiduMapLib;
-			path = ../..;
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
@@ -378,117 +567,20 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		E937821C2762B39C74C5892569A2A1DB /* Map */ = {
+		E77F41FAC7A393A1E4C2B1D5B0799534 /* Base */ = {
 			isa = PBXGroup;
 			children = (
-				214022E17C2A696731787968A2DEDAE5 /* BMK3DModelOverlay.h */,
-				7937F32B557271228E26D97AB7D8984A /* BMK3DModelOverlayView.h */,
-				F346F4E439DB49E308609850D2D401A5 /* BMK3DTraceOverlay.h */,
-				21A766129E93B99B9B4CC2418D2AC929 /* BMK3DTraceOverlayOption.h */,
-				5BF5B6BA5F9F16A578963BBC27992B43 /* BMK3DTraceOverlayView.h */,
-				6D665919F9B13F00CB2A27416004E1F8 /* BMKActionPaopaoView.h */,
-				B47D0E1BCBE5CE97E923329BD98AF868 /* BMKAnimation.h */,
-				CC4BE61473B071E9665390011BE36890 /* BMKAnnotation.h */,
-				47997879226E017FA0AB2E271206EEDD /* BMKAnnotationView.h */,
-				8487DD42AFA2B3EEEE05BD12E662B412 /* BMKArcline.h */,
-				57B7D1D86DF56407C65369930BD1EF1A /* BMKArclineView.h */,
-				B73C832F8A35825EC7A9759521EC3A3E /* BMKBackgroundMapView.h */,
-				A325446B0AE376459CB7E6E7F86ED773 /* BMKBackgroundNavigationView.h */,
-				8F7F51401837378676A28912D3B608B6 /* BMKBackgroundRoadNetView.h */,
-				0BF563BB915A0A74E4ED7B2E4DA3AF8A /* BMKBaseIndoorMapInfo.h */,
-				B17B588ED8ED53F77EFD23B6777D15F1 /* BMKBaseMarker.h */,
-				CB785C05D61997C6F1EA309B1243D833 /* BMKBaseMarkerView.h */,
-				8F71D6ACB57B6518B0E275B825DBDC25 /* BMKBaseUIView.h */,
-				AA1CD5E771C9809249B42662DB4BC93F /* BMKCircle.h */,
-				665E6589D4628E4BFF9C6F1A086B6920 /* BMKCircleView.h */,
-				2A8AA5EC7CFF37C6F57BFE8ACBA638E3 /* BMKCommonDef.h */,
-				ED2A8C6CFC3CF677CDAB33C4F076290D /* BMKCustomMapStyleOption.h */,
-				5BC3E8476016E4771D0104087A5D1777 /* BMKDrawableResource.h */,
-				4F7DC0CF8390EBB80D72CABFC899064B /* BMKFlyingGestureRecognizer.h */,
-				1A25D44461BFA94DA2B3EE7814661D47 /* BMKGeodesicLine.h */,
-				DAB88953455F1EBF258B4298152BED1E /* BMKGeodesicLineView.h */,
-				150154B2BDBC7136624E1D87D49DFFE7 /* BMKGeometryView.h */,
-				CEB90A87B1D8277F4FCC28E91588D21C /* BMKGradient.h */,
-				6A0A6BD81F41F3E8EDA2718FA7F95120 /* BMKGradientCircleView.h */,
-				EB4349127C44AB0E3AF9DA9734F03DF3 /* BMKGradientLine.h */,
-				B6E16853B8B9D01062B2DD9DD76D98CA /* BMKGradientLineView.h */,
-				D7191D7D5034919B9C773ED136718053 /* BMKGroundOverlay.h */,
-				4C29903ED3A5A25B20BC06C74AB0EB79 /* BMKGroundOverlayView.h */,
-				75A67DADDDA7EC58D50843388A373D7B /* BMKGroupUIView.h */,
-				6964C3D7483168ED623EBDB6CDFFF860 /* BMKHeatMap.h */,
-				0589E06A237EC64FF5AFA94EA575D784 /* BMKHexagonHeatMap.h */,
-				77C9414B055BA46BBB1A96C4EABD4DA8 /* BMKIconMarker.h */,
-				47F9934683C2D72B10B22018479130EC /* BMKIconMarkerView.h */,
-				7D1FA85097629A42A3D3972D488EE2BB /* BMKImageUIView.h */,
-				D5E931F32DBBBB152E9E9EEB06E4E767 /* BMKInterpolator.h */,
-				17CA70C197579143105996654AC9E8FB /* BMKLabelUIView.h */,
-				335609509E09FE6CC74A8B8D9B3EFEF1 /* BMKLineDrawType.h */,
-				8DD521D3E1E028939FED5F121F003CBF /* BMKLocationViewDisplayParam.h */,
-				6A81FA04554AB7C7070CB326D446EC56 /* BMKMapAnimation.h */,
-				59B3831DEE40858E70DCBABDCFFDD1E2 /* BMKMapComponent.h */,
-				5F2F43D93C274630C8C44F7B460218DA /* BMKMapGestureDelegate.h */,
-				80708E6AFC3779A083F3954AC1468790 /* BMKMapStatus.h */,
-				68521407C4A99F7ABC9D7172ACC2F95C /* BMKMapTouch.h */,
-				9F728069B62D271AEFBFCA14CA894255 /* BMKMapVersion.h */,
-				6FAF72166C470C9B5961ABA848687680 /* BMKMapView.h */,
-				62F3549344ADB242916BB5254489E386 /* BMKMultiColorPolylineView.h */,
-				15E0DDC5F6341D63B6F232A56FA79C93 /* BMKMultiPoint.h */,
-				3C546B420DE3FBF457504E85AA72FA33 /* BMKMultiPointOverlay.h */,
-				0F32A7DE38CDD24185BBF863C4D472FF /* BMKMultiPointOverlayView.h */,
-				B8D3D89928A5063AFAD0C6094D34A890 /* BMKMultiPolyline.h */,
-				D6B4AC752A915F828392297F86ADDBDC /* BMKMultiTexturePolylineView.h */,
-				4BFDEC7F147504339698047CABB87F0E /* BMKOfflineMap.h */,
-				E4F149FF0E9FE2FD3B88ECDA6A36CDD2 /* BMKOfflineMapType.h */,
-				1788891DEF60A96A95567B9693B0A534 /* BMKOverlay.h */,
-				5C22BB9336D4E261C059D4B66532BF59 /* BMKOverlayGLBasicView.h */,
-				4D72AE53ED4C4EE3D2389940766B06EE /* BMKOverlayPathView.h */,
-				C6791CD6F112FF197C913CB5070EED48 /* BMKOverlayView.h */,
-				7E7C019D8CDA0BDED7FFD39F98C53C07 /* BMKParticleEffectOption.h */,
-				9720906166B0C93DD35169DF31A007F6 /* BMKPinAnnotationView.h */,
-				84BFCB042D8C300480A0482F1984AB32 /* BMKPointAnnotation.h */,
-				D23909F9FDBA6F04A5EFF3484A5D17DB /* BMKPolygon.h */,
-				29CC0F3D32B0A336A529AD09EBE90F39 /* BMKPolygonView.h */,
-				91E3EC6D1AB160BE538AA5557D6D618B /* BMKPolyline.h */,
-				2927C9CF911048EE0C053B25A1D42E8C /* BMKPolylineView.h */,
-				38EF31CB3E27C2F0B69B40A92D1776CB /* BMKPrismOverlay.h */,
-				D68BAD3B4ED8442A7481D38D5949A8B8 /* BMKPrismOverlayView.h */,
-				EF4C7BFBE4F142C2ECC878316EA704BF /* BMKRichUIOption.h */,
-				C32A77BAF07E3E15BB77B0E11D346035 /* BMKRichView.h */,
-				A667EA0D7C84E84B13D7B99495AAEDE0 /* BMKShape.h */,
-				040882A50A5A5D524B4C6F2497832FAD /* BMKText.h */,
-				3C002CE751FECCCCF28DE2D25B2AFD2A /* BMKTextMarker.h */,
-				FB3F0AE1D5D8D4BFE7E7E37DF16D7E93 /* BMKTextMarkerView.h */,
-				B7412BF02F3ABBEBA6DA5393D76041F1 /* BMKTextPathMarker.h */,
-				0DCE79363E8D09492D75D5AF803E0BB3 /* BMKTextPathMarkerView.h */,
-				82C93620D7930DE0B6A04AB906051FA3 /* BMKTextStyle.h */,
-				A558A8E9012F5DC075F2152B1862A25D /* BMKTextView.h */,
-				DD1F9A3AAFE3D296C6D77D841617A811 /* BMKTileLayer.h */,
-				DA5D7C1F9CE9225F04E5C8CB05CA17F3 /* BMKTileLayerView.h */,
-				D874403122E95D7572A944A1EC7E15C4 /* BMKTraceOverlay.h */,
-				0C5C678C35C59DD71D141572B86D0C5D /* BMKTraceOverlayOption.h */,
-				B7F34596FF49DA74EB2FA92EF0CC5168 /* BMKTraceOverlayView.h */,
-				8E424259BE7AA84F72C185FCC265EA9A /* mapapi.bundle */,
-				C9F1AEDA1E4AE7E2A384E8023D6AE10B /* Frameworks */,
+				DEF50B9F92A7740239C2F2A917F43379 /* BMKBaseComponent.h */,
+				8992F4DEAE971A18CF03703284B1837A /* BMKBaseLog.h */,
+				6920BCFCDCCA689F3BC208E1E46311FD /* BMKCommonInfo.h */,
+				9D0EB6D5EF54E1C6170FD47B23079C27 /* BMKGeneralDelegate.h */,
+				390DE40E3F9C1712BD2FF6A367CE5BC1 /* BMKMapManager.h */,
+				7BCA68BF3B68A628AE97903F7C7558CB /* BMKTypes.h */,
+				AB860D00D6A3246C5B55731CE1300112 /* BMKUserLocation.h */,
+				873B8FA5FDD208E31C3C68ED3D95D580 /* BMKVersion.h */,
+				B2113D5B547E263275A75F92152303FB /* Frameworks */,
 			);
-			name = Map;
-			sourceTree = "<group>";
-		};
-		EC67276EB95E3988919246F8D45E9ADD /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				F60B2BBD316A40895B9F1997EEA0B756 /* BMKLocationKit.xcframework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		EDDE04B678EBA265F04F2D6C89804724 /* Pod */ = {
-			isa = PBXGroup;
-			children = (
-				9864C55212496FC1C79F1E29A526A323 /* IOSBaiduMapLib.podspec */,
-				33B59358D005BB798F7739BAEEFA491E /* LICENSE */,
-				8A7E4A3E91F1413FE7E9E882AA62C50E /* README.md */,
-			);
-			name = Pod;
+			name = Base;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -517,7 +609,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				B5FDBAB6A3316D983404D700BBFF127D /* PBXTargetDependency */,
+				FD62F236AD3F877F3B4DBD20C04F3F86 /* PBXTargetDependency */,
 			);
 			name = "Pods-IOSBaiduMapLib_Example";
 			productName = Pods_IOSBaiduMapLib_Example;
@@ -597,18 +689,18 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		B5FDBAB6A3316D983404D700BBFF127D /* PBXTargetDependency */ = {
+		FD62F236AD3F877F3B4DBD20C04F3F86 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = IOSBaiduMapLib;
 			target = D8C523D3C2344822FD63C084CDE07604 /* IOSBaiduMapLib */;
-			targetProxy = 29FFC1F052392593CC3264D4A3C729C3 /* PBXContainerItemProxy */;
+			targetProxy = 2B014A325C0951C8C5209C77897FA647 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		290CE981F922A6B9E4429DBC2A22582D /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6E11EFF134F0AF7BEF03A69B48F57CA6 /* IOSBaiduMapLib.debug.xcconfig */;
+			baseConfigurationReference = 2C45EA51DFC65B5199AC729E231815A6 /* IOSBaiduMapLib.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -755,7 +847,7 @@
 		};
 		BEF29AF610F93058E7577F280A947EDF /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2C6E833E300BACCC0161788FB6D7D0BB /* IOSBaiduMapLib.release.xcconfig */;
+			baseConfigurationReference = F0782E8CE2C17C2E063DF88ED61C0AF8 /* IOSBaiduMapLib.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
